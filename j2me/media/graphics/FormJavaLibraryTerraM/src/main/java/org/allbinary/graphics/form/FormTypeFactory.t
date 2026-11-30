@@ -1,0 +1,97 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.graphics.form
+-- jclass FormTypeFactory extends Object
+-- jfield FormTypeFactory UNK NULL_FORM_TYPE TEMP_HORIZONTAL_FORM HORIZONTAL_FORM VERTICAL_CENTER_FORM
+FormTypeFactory__sinit = global(int64, 0)
+FormTypeFactory__sv_instance = global(int64, 0)
+terra FormTypeFactory__sget_instance() : int64
+    FormTypeFactory__clinit()
+    return FormTypeFactory__sv_instance
+end
+terra FormTypeFactory__sset_instance(v : int64) : int64
+    FormTypeFactory__clinit()
+    FormTypeFactory__sv_instance = v
+    return v
+end
+terra FormTypeFactory__clinit() : int64
+    if (FormTypeFactory__sinit ~= 0) then
+        return 0
+    end
+    FormTypeFactory__sinit = 1
+    Object__clinit()
+    FormTypeFactory__sv_instance = FormTypeFactory__new_0()
+    return 0
+end
+terra FormTypeFactory__initFields(this : int64) : int64
+    FormTypeFactory__uset_UNK(this, jr_str("Unknown FormType"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    FormTypeFactory__uset_NULL_FORM_TYPE(this, FormType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())))
+    if (jexc ~= 0) then
+        return 0
+    end
+    FormTypeFactory__uset_TEMP_HORIZONTAL_FORM(this, FormType__new_1(jr_str("TempHorizontal")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    FormTypeFactory__uset_HORIZONTAL_FORM(this, FormType__new_1(jr_str("Horizontal")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    FormTypeFactory__uset_VERTICAL_CENTER_FORM(this, FormType__new_1(jr_str("Vertical")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra FormTypeFactory__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return FormTypeFactory__initFields(this)
+end
+terra FormTypeFactory__new_0() : int64
+    FormTypeFactory__clinit()
+    var this : int64 = jnew(jcid_FormTypeFactory, jsize_FormTypeFactory)
+    FormTypeFactory__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra FormTypeFactory__s_getInstance_0() : int64
+    FormTypeFactory__clinit()
+    do return FormTypeFactory__sget_instance() end
+    return 0
+end
+terra FormTypeFactory__m_getFormType_0(this : int64) : int64
+    var l_displayInfo : int64 = DisplayInfoSingleton__s_getInstance_0()
+    if (jexc ~= 0) then
+        return 0
+    end
+    var l_formType : int64 = 0
+    if jt(jm_isPortrait_0(l_displayInfo)) then
+        l_formType = FormTypeFactory__uget_VERTICAL_CENTER_FORM(this)
+    else
+        l_formType = FormTypeFactory__uget_HORIZONTAL_FORM(this)
+    end
+    do return l_formType end
+    return 0
+end
+

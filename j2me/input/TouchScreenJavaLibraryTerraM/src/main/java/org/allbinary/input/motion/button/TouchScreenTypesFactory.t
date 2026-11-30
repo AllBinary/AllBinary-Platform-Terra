@@ -1,0 +1,79 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2025 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.input.motion.button
+-- jclass TouchScreenTypesFactory extends Object
+-- jfield TouchScreenTypesFactory FINGER NOTOUCH STYLUS UNDEFINED
+TouchScreenTypesFactory__sinit = global(int64, 0)
+TouchScreenTypesFactory__sv_instance = global(int64, 0)
+terra TouchScreenTypesFactory__sget_instance() : int64
+    TouchScreenTypesFactory__clinit()
+    return TouchScreenTypesFactory__sv_instance
+end
+terra TouchScreenTypesFactory__sset_instance(v : int64) : int64
+    TouchScreenTypesFactory__clinit()
+    TouchScreenTypesFactory__sv_instance = v
+    return v
+end
+terra TouchScreenTypesFactory__clinit() : int64
+    if (TouchScreenTypesFactory__sinit ~= 0) then
+        return 0
+    end
+    TouchScreenTypesFactory__sinit = 1
+    Object__clinit()
+    TouchScreenTypesFactory__sv_instance = TouchScreenTypesFactory__new_0()
+    return 0
+end
+terra TouchScreenTypesFactory__initFields(this : int64) : int64
+    TouchScreenTypesFactory__uset_FINGER(this, TouchScreenType__new_1(jr_str("Finger")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    TouchScreenTypesFactory__uset_NOTOUCH(this, TouchScreenType__new_1(jr_str("No Touch")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    TouchScreenTypesFactory__uset_STYLUS(this, TouchScreenType__new_1(jr_str("Stylus")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    TouchScreenTypesFactory__uset_UNDEFINED(this, TouchScreenType__new_1(jr_str("Undefined")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra TouchScreenTypesFactory__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return TouchScreenTypesFactory__initFields(this)
+end
+terra TouchScreenTypesFactory__new_0() : int64
+    TouchScreenTypesFactory__clinit()
+    var this : int64 = jnew(jcid_TouchScreenTypesFactory, jsize_TouchScreenTypesFactory)
+    TouchScreenTypesFactory__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra TouchScreenTypesFactory__s_getInstance_0() : int64
+    TouchScreenTypesFactory__clinit()
+    do return TouchScreenTypesFactory__sget_instance() end
+    return 0
+end
+

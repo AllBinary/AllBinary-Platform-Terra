@@ -1,0 +1,97 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.layer
+-- jclass PaintableLayerComposite extends Paintable
+-- jfield PaintableLayerComposite paintableArray
+PaintableLayerComposite__sinit = global(int64, 0)
+terra PaintableLayerComposite__clinit() : int64
+    if (PaintableLayerComposite__sinit ~= 0) then
+        return 0
+    end
+    PaintableLayerComposite__sinit = 1
+    Paintable__clinit()
+    return 0
+end
+terra PaintableLayerComposite__initFields(this : int64) : int64
+    return 0
+end
+terra PaintableLayerComposite__init_1(this : int64, p_paintableArray : int64) : int64
+    var l_paintableArray : int64 = p_paintableArray
+    Paintable__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    PaintableLayerComposite__initFields(this)
+    PaintableLayerComposite__uset_paintableArray(this, l_paintableArray)
+    return 0
+end
+terra PaintableLayerComposite__new_1(p_paintableArray : int64) : int64
+    PaintableLayerComposite__clinit()
+    var this : int64 = jnew(jcid_PaintableLayerComposite, jsize_PaintableLayerComposite)
+    PaintableLayerComposite__init_1(this, p_paintableArray)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra PaintableLayerComposite__m_paint_1__pO(this : int64, p_graphics : int64) : int64
+    var l_graphics : int64 = p_graphics
+    do
+        var l_index : int64 = jr_alen(PaintableLayerComposite__uget_paintableArray(this))
+        var jfirst_N67620 : bool = true
+        while true do
+            jfirst_N67620 = false
+            if (not jt(jb((jr_predec(l_index) >= 0)))) then
+                break
+            end
+            jm_paint_1__hO(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics)
+            if (jexc ~= 0) then
+                break
+            end
+        end
+    end
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra PaintableLayerComposite__m_paintThreed_1__pO(this : int64, p_graphics : int64) : int64
+    var l_graphics : int64 = p_graphics
+    var l_paintableInterface : int64 = 0
+    do
+        var l_index : int64 = jr_alen(PaintableLayerComposite__uget_paintableArray(this))
+        var jfirst_N67830 : bool = true
+        while true do
+            jfirst_N67830 = false
+            if (not jt(jb((jr_predec(l_index) >= 0)))) then
+                break
+            end
+            l_paintableInterface = jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index)
+            if (jexc ~= 0) then
+                break
+            end
+            jm_paintThreed_1__hO(l_paintableInterface, l_graphics)
+            if (jexc ~= 0) then
+                break
+            end
+        end
+    end
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+

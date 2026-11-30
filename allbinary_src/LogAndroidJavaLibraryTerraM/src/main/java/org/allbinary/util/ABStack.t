@@ -1,0 +1,46 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2026 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.util
+-- jclass ABStack extends Stack
+ABStack__sinit = global(int64, 0)
+terra ABStack__clinit() : int64
+    if (ABStack__sinit ~= 0) then
+        return 0
+    end
+    ABStack__sinit = 1
+    Stack__clinit()
+    return 0
+end
+terra ABStack__initFields(this : int64) : int64
+    return 0
+end
+terra ABStack__init_0(this : int64) : int64
+    Stack__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return ABStack__initFields(this)
+end
+terra ABStack__new_0() : int64
+    ABStack__clinit()
+    var this : int64 = jnew(jcid_ABStack, jsize_ABStack)
+    ABStack__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+

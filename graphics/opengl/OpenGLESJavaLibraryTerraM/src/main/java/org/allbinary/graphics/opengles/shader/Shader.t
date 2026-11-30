@@ -1,0 +1,59 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2025 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.graphics.opengles.shader
+-- jclass Shader extends Object
+-- jfield Shader shaderName shaderStringList shaderAsString shaderHandle
+Shader__sinit = global(int64, 0)
+terra Shader__clinit() : int64
+    if (Shader__sinit ~= 0) then
+        return 0
+    end
+    Shader__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra Shader__initFields(this : int64) : int64
+    Shader__uset_shaderName(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    Shader__uset_shaderStringList(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    Shader__uset_shaderAsString(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra Shader__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return Shader__initFields(this)
+end
+terra Shader__new_0() : int64
+    Shader__clinit()
+    var this : int64 = jnew(jcid_Shader, jsize_Shader)
+    Shader__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+

@@ -1,0 +1,55 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.util.cache
+-- jclass NoCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
+NoCacheableFactory__sinit = global(int64, 0)
+terra NoCacheableFactory__clinit() : int64
+    if (NoCacheableFactory__sinit ~= 0) then
+        return 0
+    end
+    NoCacheableFactory__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra NoCacheableFactory__initFields(this : int64) : int64
+    return 0
+end
+terra NoCacheableFactory__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    NoCacheableFactory__initFields(this)
+    return 0
+end
+terra NoCacheableFactory__new_0() : int64
+    NoCacheableFactory__clinit()
+    var this : int64 = jnew(jcid_NoCacheableFactory, jsize_NoCacheableFactory)
+    NoCacheableFactory__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra NoCacheableFactory__m_getInstance_1__pO(this : int64, p_key : int64) : int64
+    var l_key : int64 = p_key
+    jthrow(Exception__new_1(jr_str("This Factory Does Not")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+

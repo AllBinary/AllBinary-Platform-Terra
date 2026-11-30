@@ -1,0 +1,63 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.input.motion.button
+-- jclass TouchButtonStrafeRightResource extends TouchButtonResource
+TouchButtonStrafeRightResource__sinit = global(int64, 0)
+TouchButtonStrafeRightResource__sv_instance = global(int64, 0)
+terra TouchButtonStrafeRightResource__sget_instance() : int64
+    TouchButtonStrafeRightResource__clinit()
+    return TouchButtonStrafeRightResource__sv_instance
+end
+terra TouchButtonStrafeRightResource__sset_instance(v : int64) : int64
+    TouchButtonStrafeRightResource__clinit()
+    TouchButtonStrafeRightResource__sv_instance = v
+    return v
+end
+terra TouchButtonStrafeRightResource__clinit() : int64
+    if (TouchButtonStrafeRightResource__sinit ~= 0) then
+        return 0
+    end
+    TouchButtonStrafeRightResource__sinit = 1
+    TouchButtonResource__clinit()
+    TouchButtonStrafeRightResource__sv_instance = TouchButtonStrafeRightResource__new_0()
+    return 0
+end
+terra TouchButtonStrafeRightResource__initFields(this : int64) : int64
+    return 0
+end
+terra TouchButtonStrafeRightResource__s_getInstance_0() : int64
+    TouchButtonStrafeRightResource__clinit()
+    do return TouchButtonStrafeRightResource__sget_instance() end
+    return 0
+end
+terra TouchButtonStrafeRightResource__init_0(this : int64) : int64
+    TouchButtonResource__init_2(this, jr_str("/touch_button_strafe_right_arrow_64_by_64.png"), jr_str("/touch_button_strafe_right_arrow_hint_64_by_64.png"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    TouchButtonStrafeRightResource__initFields(this)
+    return 0
+end
+terra TouchButtonStrafeRightResource__new_0() : int64
+    TouchButtonStrafeRightResource__clinit()
+    var this : int64 = jnew(jcid_TouchButtonStrafeRightResource, jsize_TouchButtonStrafeRightResource)
+    TouchButtonStrafeRightResource__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+

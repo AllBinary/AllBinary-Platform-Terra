@@ -1,0 +1,75 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2011 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.communication.http
+-- jclass HttpData extends Object
+-- jfield HttpData EQUALS PARAM_SEP URL_PARAM_SEP URL_LABEL
+HttpData__sinit = global(int64, 0)
+HttpData__sv_instance = global(int64, 0)
+terra HttpData__sget_instance() : int64
+    HttpData__clinit()
+    return HttpData__sv_instance
+end
+terra HttpData__sset_instance(v : int64) : int64
+    HttpData__clinit()
+    HttpData__sv_instance = v
+    return v
+end
+terra HttpData__clinit() : int64
+    if (HttpData__sinit ~= 0) then
+        return 0
+    end
+    HttpData__sinit = 1
+    Object__clinit()
+    HttpData__sv_instance = HttpData__new_0()
+    return 0
+end
+terra HttpData__initFields(this : int64) : int64
+    HttpData__uset_URL_LABEL(this, jr_str("Url: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra HttpData__s_getInstance_0() : int64
+    HttpData__clinit()
+    do return HttpData__sget_instance() end
+    return 0
+end
+terra HttpData__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    HttpData__initFields(this)
+    var l_commonSeps : int64 = CommonSeps__s_getInstance_0()
+    if (jexc ~= 0) then
+        return 0
+    end
+    HttpData__uset_EQUALS(this, jgetf_EQUALS(l_commonSeps))
+    HttpData__uset_PARAM_SEP(this, jgetf_AMPERSAND(l_commonSeps))
+    HttpData__uset_URL_PARAM_SEP(this, jgetf_QUESTION(l_commonSeps))
+    return 0
+end
+terra HttpData__new_0() : int64
+    HttpData__clinit()
+    var this : int64 = jnew(jcid_HttpData, jsize_HttpData)
+    HttpData__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+

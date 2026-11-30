@@ -1,0 +1,100 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.score
+-- jclass HighScoresCanvasInputProcessor extends PlayerGameInput
+-- jfield HighScoresCanvasInputProcessor highScoresCanvas
+HighScoresCanvasInputProcessor__sinit = global(int64, 0)
+terra HighScoresCanvasInputProcessor__clinit() : int64
+    if (HighScoresCanvasInputProcessor__sinit ~= 0) then
+        return 0
+    end
+    HighScoresCanvasInputProcessor__sinit = 1
+    PlayerGameInput__clinit()
+    return 0
+end
+terra HighScoresCanvasInputProcessor__initFields(this : int64) : int64
+    return 0
+end
+terra HighScoresCanvasInputProcessor__init_1(this : int64, p_highScoresCanvas : int64) : int64
+    var l_highScoresCanvas : int64 = p_highScoresCanvas
+    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
+    if (jexc ~= 0) then
+        return 0
+    end
+    HighScoresCanvasInputProcessor__initFields(this)
+    HighScoresCanvasInputProcessor__uset_highScoresCanvas(this, l_highScoresCanvas)
+    return 0
+end
+terra HighScoresCanvasInputProcessor__new_1(p_highScoresCanvas : int64) : int64
+    HighScoresCanvasInputProcessor__clinit()
+    var this : int64 = jnew(jcid_HighScoresCanvasInputProcessor, jsize_HighScoresCanvasInputProcessor)
+    HighScoresCanvasInputProcessor__init_1(this, p_highScoresCanvas)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra HighScoresCanvasInputProcessor__m_open_0(this : int64) : int64
+    return 0
+end
+terra HighScoresCanvasInputProcessor__m_close_0(this : int64) : int64
+    return 0
+end
+terra HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this : int64, p_gameKeyEvent : int64) : int64
+    var l_gameKeyEvent : int64 = p_gameKeyEvent
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_update_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this : int64, p_gameKeyEvent : int64) : int64
+    var l_gameKeyEvent : int64 = p_gameKeyEvent
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_update_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this : int64, p_gameKeyEvent : int64) : int64
+    var l_gameKeyEvent : int64 = p_gameKeyEvent
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_update_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra HighScoresCanvasInputProcessor__m_paint_1__pO(this : int64, p_graphics : int64) : int64
+    var l_graphics : int64 = p_graphics
+    return 0
+end
+terra HighScoresCanvasInputProcessor__m_getHighScoresCanvas_0(this : int64) : int64
+    do return HighScoresCanvasInputProcessor__uget_highScoresCanvas(this) end
+    return 0
+end
+

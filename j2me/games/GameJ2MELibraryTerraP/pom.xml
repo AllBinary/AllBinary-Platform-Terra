@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMTerra</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMTerra</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryTerraM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryTerraM</module>
+        <!--
+        <module>../../../../working_thirdpartyterra/security/BouncyCastleDESJavaLibraryTerraM</module>
+        <module>../../../../working_thirdpartyterra/communication/XmlRpc/XmlRpcJavaLibraryTerraM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryTerraM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryTerraM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryTerraM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryTerraM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryTerraM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryTerraM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryTerraM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryTerraM</module>
+
+        <module>../../DebugJavaLibraryTerraM</module>             
+        <module>../../ResourceLibraryTerraM</module>
+        <module>../../ResourceJ2MEJavaLibraryTerraM</module>
+        <!--<module>../../AndroidResourceLibraryTerraM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryTerraM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryTerraM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryTerraM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryTerraM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryTerraM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryTerraM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryTerraM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryTerraM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryTerraM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryTerraM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryTerraM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryTerraM</module>
+
+        <module>../../games/GameInputLibraryTerraM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryTerraM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryTerraM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryTerraM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryTerraM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryTerraM</module>   
+        <module>../../games/GameConfigurationJavaLibraryTerraM</module>
+
+        <module>../../games/GameIntermissionLibraryTerraM</module>
+
+        <module>../../GroupLibraryTerraM</module>
+
+        <module>../../input/NoSensorJavaLibraryTerraM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryTerraM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryTerraM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryTerraM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryTerraM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryTerraM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryTerraM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryTerraM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryTerraM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryTerraM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryTerraM</module>
+        <module>../../input/MotionGestureJavaLibraryTerraM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryTerraM</module>
+
+        <module>../../games/GameInputPersistanceLibraryTerraM</module>
+        <module>../../games/GameInputNoPersistanceLibraryTerraM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryTerraM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryTerraM</module>
+        <module>../../input/NoGyroSensorJavaLibraryTerraM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryTerraM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryTerraM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryTerraM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryTerraM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryTerraM</module>
+        <module>../../media/sound/SoundJ2MELibraryTerraM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryTerraM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryTerraM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryTerraM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryTerraM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryTerraM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryTerraM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryTerraM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryTerraM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryTerraM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryTerraM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryTerraM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryTerraM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryTerraM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryTerraM</module>
+        <module>../../games/GameResourceJavaLibraryTerraM</module>
+        <module>../../games/GameSoundsJavaLibraryTerraM</module>
+
+        <module>../../input/TouchInputLibraryTerraP</module>
+
+        <module>../../media/MediaDataTerraM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryTerraM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryTerraM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryTerraM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryTerraM</module>
+
+        <module>../../FullScreenNoneJavaLibraryTerraM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryTerraM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryTerraM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryTerraM</module>
+
+        <module>../../lib/TrigJ2MELibraryTerraM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryTerraM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryTerraM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryTerraM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryTerraM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryTerraM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryTerraM</module>
+
+        <module>../GameNotificationJavaLibraryTerraM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryTerraM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryTerraM</module>
+        <module>../SWTJavaLibraryTerraM</module>
+        <module>../GameJ2MELibraryTerraM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOTerraM</module>
+        -->
+    
+    </modules>
+
+</project>
+

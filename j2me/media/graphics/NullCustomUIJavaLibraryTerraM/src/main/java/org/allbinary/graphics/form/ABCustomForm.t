@@ -1,0 +1,104 @@
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.graphics.form
+-- jclass ABCustomForm extends CustomScreen
+-- jfield ABCustomForm logUtil commonStrings
+ABCustomForm__sinit = global(int64, 0)
+terra ABCustomForm__clinit() : int64
+    if (ABCustomForm__sinit ~= 0) then
+        return 0
+    end
+    ABCustomForm__sinit = 1
+    CustomScreen__clinit()
+    return 0
+end
+terra ABCustomForm__initFields(this : int64) : int64
+    ABCustomForm__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    ABCustomForm__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra ABCustomForm__init_4(this : int64, p_title : int64, p_items : int64, p_backgroundBasicColor : int64, p_foregroundBasicColor : int64) : int64
+    var l_title : int64 = p_title
+    var l_items : int64 = p_items
+    var l_backgroundBasicColor : int64 = p_backgroundBasicColor
+    var l_foregroundBasicColor : int64 = p_foregroundBasicColor
+    CustomScreen__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    ABCustomForm__initFields(this)
+    return 0
+end
+terra ABCustomForm__new_4(p_title : int64, p_items : int64, p_backgroundBasicColor : int64, p_foregroundBasicColor : int64) : int64
+    ABCustomForm__clinit()
+    var this : int64 = jnew(jcid_ABCustomForm, jsize_ABCustomForm)
+    ABCustomForm__init_4(this, p_title, p_items, p_backgroundBasicColor, p_foregroundBasicColor)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra ABCustomForm__m_getAllitems_0(this : int64) : int64
+    do return jr_newArray(0) end
+    return 0
+end
+terra ABCustomForm__m_size_0(this : int64) : int64
+    do return 0 end
+    return 0
+end
+terra ABCustomForm__m_setSelectedIndex_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    return 0
+end
+terra ABCustomForm__m_getSelectedIndex_0(this : int64) : int64
+    do return 0 end
+    return 0
+end
+terra ABCustomForm__m_deleteAll_0(this : int64) : int64
+    return 0
+end
+terra ABCustomForm__m_delete_1__pI(this : int64, p_itemNum : int64) : int64
+    var l_itemNum : int64 = p_itemNum
+    return 0
+end
+terra ABCustomForm__m_append_1__pO(this : int64, p_item : int64) : int64
+    var l_item : int64 = p_item
+    do return ((-1)) end
+    return 0
+end
+terra ABCustomForm__m_insert_2__pIO(this : int64, p_itemNum : int64, p_item : int64) : int64
+    var l_itemNum : int64 = p_itemNum
+    var l_item : int64 = p_item
+    return 0
+end
+terra ABCustomForm__m_set_2__pIO(this : int64, p_itemNum : int64, p_item : int64) : int64
+    var l_itemNum : int64 = p_itemNum
+    var l_item : int64 = p_item
+    return 0
+end
+terra ABCustomForm__m_get_1__pI(this : int64, p_itemNum : int64) : int64
+    var l_itemNum : int64 = p_itemNum
+    do return ABCustomItem__s_getNullInstance_0() end
+    return 0
+end
+terra ABCustomForm__m_getWidth_0(this : int64) : int64
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra ABCustomForm__m_paint_1__pO(this : int64, p_graphics : int64) : int64
+    var l_graphics : int64 = p_graphics
+    return 0
+end
+terra ABCustomForm__m_getTitle_0(this : int64) : int64
+    do return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) end
+    return 0
+end
+

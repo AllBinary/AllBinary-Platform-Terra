@@ -1,0 +1,13 @@
+-- Generated Code Do Not Modify
+-- jpackage java.lang.annotation
+-- jinterface Annotation
+-- jabstract Annotation annotationType_0
+Annotation__sinit = global(int64, 0)
+terra Annotation__clinit() : int64
+    if (Annotation__sinit ~= 0) then
+        return 0
+    end
+    Annotation__sinit = 1
+    return 0
+end
+

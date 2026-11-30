@@ -1,0 +1,57 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.displayable.canvas
+-- jclass GameProcessor extends Processor
+-- jfield GameProcessor gameCanvas
+GameProcessor__sinit = global(int64, 0)
+terra GameProcessor__clinit() : int64
+    if (GameProcessor__sinit ~= 0) then
+        return 0
+    end
+    GameProcessor__sinit = 1
+    Processor__clinit()
+    return 0
+end
+terra GameProcessor__initFields(this : int64) : int64
+    return 0
+end
+terra GameProcessor__init_1(this : int64, p_gameCanvas : int64) : int64
+    var l_gameCanvas : int64 = p_gameCanvas
+    Processor__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    GameProcessor__initFields(this)
+    GameProcessor__uset_gameCanvas(this, l_gameCanvas)
+    return 0
+end
+terra GameProcessor__new_1(p_gameCanvas : int64) : int64
+    GameProcessor__clinit()
+    var this : int64 = jnew(jcid_GameProcessor, jsize_GameProcessor)
+    GameProcessor__init_1(this, p_gameCanvas)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra GameProcessor__m_process_0(this : int64) : int64
+    jm_processPlayingGame_0(GameProcessor__uget_gameCanvas(this))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+

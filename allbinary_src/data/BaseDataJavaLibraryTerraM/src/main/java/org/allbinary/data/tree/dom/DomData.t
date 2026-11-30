@@ -1,0 +1,102 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.data.tree.dom
+-- jclass DomData extends Object
+DomData__sinit = global(int64, 0)
+DomData__sv_ID = global(int64, 0)
+terra DomData__sget_ID() : int64
+    DomData__clinit()
+    return DomData__sv_ID
+end
+terra DomData__sset_ID(v : int64) : int64
+    DomData__clinit()
+    DomData__sv_ID = v
+    return v
+end
+DomData__sv_CHILD = global(int64, 0)
+terra DomData__sget_CHILD() : int64
+    DomData__clinit()
+    return DomData__sv_CHILD
+end
+terra DomData__sset_CHILD(v : int64) : int64
+    DomData__clinit()
+    DomData__sv_CHILD = v
+    return v
+end
+DomData__sv_NAME = global(int64, 0)
+terra DomData__sget_NAME() : int64
+    DomData__clinit()
+    return DomData__sv_NAME
+end
+terra DomData__sset_NAME(v : int64) : int64
+    DomData__clinit()
+    DomData__sv_NAME = v
+    return v
+end
+DomData__sv_VALUE = global(int64, 0)
+terra DomData__sget_VALUE() : int64
+    DomData__clinit()
+    return DomData__sv_VALUE
+end
+terra DomData__sset_VALUE(v : int64) : int64
+    DomData__clinit()
+    DomData__sv_VALUE = v
+    return v
+end
+DomData__sv_INDEX = global(int64, 0)
+terra DomData__sget_INDEX() : int64
+    DomData__clinit()
+    return DomData__sv_INDEX
+end
+terra DomData__sset_INDEX(v : int64) : int64
+    DomData__clinit()
+    DomData__sv_INDEX = v
+    return v
+end
+terra DomData__clinit() : int64
+    if (DomData__sinit ~= 0) then
+        return 0
+    end
+    DomData__sinit = 1
+    Object__clinit()
+    DomData__sv_ID = jr_str("id")
+    DomData__sv_CHILD = jr_str("child")
+    DomData__sv_NAME = jr_str("name")
+    DomData__sv_VALUE = jr_str("value")
+    DomData__sv_INDEX = jr_str("index")
+    return 0
+end
+terra DomData__initFields(this : int64) : int64
+    return 0
+end
+terra DomData__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    DomData__initFields(this)
+    return 0
+end
+terra DomData__new_0() : int64
+    DomData__clinit()
+    var this : int64 = jnew(jcid_DomData, jsize_DomData)
+    DomData__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+

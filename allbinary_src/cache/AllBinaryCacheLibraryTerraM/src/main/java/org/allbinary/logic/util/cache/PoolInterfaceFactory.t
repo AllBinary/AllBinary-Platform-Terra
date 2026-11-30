@@ -1,0 +1,58 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2007 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.util.cache
+-- jclass PoolInterfaceFactory extends Object
+PoolInterfaceFactory__sinit = global(int64, 0)
+terra PoolInterfaceFactory__clinit() : int64
+    if (PoolInterfaceFactory__sinit ~= 0) then
+        return 0
+    end
+    PoolInterfaceFactory__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra PoolInterfaceFactory__initFields(this : int64) : int64
+    return 0
+end
+terra PoolInterfaceFactory__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    PoolInterfaceFactory__initFields(this)
+    return 0
+end
+terra PoolInterfaceFactory__new_0() : int64
+    PoolInterfaceFactory__clinit()
+    var this : int64 = jnew(jcid_PoolInterfaceFactory, jsize_PoolInterfaceFactory)
+    PoolInterfaceFactory__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra PoolInterfaceFactory__s_getInstance_3__pOOO(p_cacheableInterfaceFactoryInterface : int64, p_poolType : int64, p_cachePolicy : int64) : int64
+    PoolInterfaceFactory__clinit()
+    var l_cacheableInterfaceFactoryInterface : int64 = p_cacheableInterfaceFactoryInterface
+    var l_poolType : int64 = p_poolType
+    var l_cachePolicy : int64 = p_cachePolicy
+    jthrow(Exception__new_1(jr_concat(jr_str("No Such PoolType: "), jm_toString_0(l_poolType))))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+

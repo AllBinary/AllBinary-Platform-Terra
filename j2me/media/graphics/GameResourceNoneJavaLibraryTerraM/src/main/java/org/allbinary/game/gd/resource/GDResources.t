@@ -1,0 +1,67 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.gd.resource
+-- jclass GDResources extends Object
+-- jfield GDResources resourceStringArray currentLayoutRequiredTotal
+GDResources__sinit = global(int64, 0)
+GDResources__sv_instance = global(int64, 0)
+terra GDResources__sget_instance() : int64
+    GDResources__clinit()
+    return GDResources__sv_instance
+end
+terra GDResources__sset_instance(v : int64) : int64
+    GDResources__clinit()
+    GDResources__sv_instance = v
+    return v
+end
+terra GDResources__clinit() : int64
+    if (GDResources__sinit ~= 0) then
+        return 0
+    end
+    GDResources__sinit = 1
+    Object__clinit()
+    GDResources__sv_instance = GDResources__new_0()
+    return 0
+end
+terra GDResources__initFields(this : int64) : int64
+    GDResources__uset_resourceStringArray(this, jr_newArray(0))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra GDResources__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return GDResources__initFields(this)
+end
+terra GDResources__new_0() : int64
+    GDResources__clinit()
+    var this : int64 = jnew(jcid_GDResources, jsize_GDResources)
+    GDResources__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra GDResources__s_getInstance_0() : int64
+    GDResources__clinit()
+    do return GDResources__sget_instance() end
+    return 0
+end
+

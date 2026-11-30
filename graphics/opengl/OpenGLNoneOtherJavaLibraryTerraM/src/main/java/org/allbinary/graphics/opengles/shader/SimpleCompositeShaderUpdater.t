@@ -1,0 +1,51 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2025 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.graphics.opengles.shader
+-- jclass SimpleCompositeShaderUpdater extends CompositeShaderUpdater
+SimpleCompositeShaderUpdater__sinit = global(int64, 0)
+terra SimpleCompositeShaderUpdater__clinit() : int64
+    if (SimpleCompositeShaderUpdater__sinit ~= 0) then
+        return 0
+    end
+    SimpleCompositeShaderUpdater__sinit = 1
+    CompositeShaderUpdater__clinit()
+    return 0
+end
+terra SimpleCompositeShaderUpdater__initFields(this : int64) : int64
+    return 0
+end
+terra SimpleCompositeShaderUpdater__init_4(this : int64, p_uniformBlockArray : int64, p_uniformArray : int64, p_attributeArray : int64, p_attributeHandleArray : int64) : int64
+    var l_uniformBlockArray : int64 = p_uniformBlockArray
+    var l_uniformArray : int64 = p_uniformArray
+    var l_attributeArray : int64 = p_attributeArray
+    var l_attributeHandleArray : int64 = p_attributeHandleArray
+    CompositeShaderUpdater__init_4(this, l_uniformBlockArray, l_uniformArray, l_attributeArray, l_attributeHandleArray)
+    if (jexc ~= 0) then
+        return 0
+    end
+    SimpleCompositeShaderUpdater__initFields(this)
+    return 0
+end
+terra SimpleCompositeShaderUpdater__new_4(p_uniformBlockArray : int64, p_uniformArray : int64, p_attributeArray : int64, p_attributeHandleArray : int64) : int64
+    SimpleCompositeShaderUpdater__clinit()
+    var this : int64 = jnew(jcid_SimpleCompositeShaderUpdater, jsize_SimpleCompositeShaderUpdater)
+    SimpleCompositeShaderUpdater__init_4(this, p_uniformBlockArray, p_uniformArray, p_attributeArray, p_attributeHandleArray)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+

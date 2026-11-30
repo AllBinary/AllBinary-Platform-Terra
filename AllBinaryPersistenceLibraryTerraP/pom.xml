@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPTerra</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPTerra</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryTerraM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryTerraM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryTerraM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryTerraM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryTerraM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryTerraM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryTerraM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryTerraM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryTerraM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryTerraM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryTerraM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryTerraM</module>-->
+        <module>../j2me/PCResourceLibraryTerraM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryTerraM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryTerraM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryTerraM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryTerraM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryTerraM</module>
+        -->
+    </modules>
+
+</project>
+

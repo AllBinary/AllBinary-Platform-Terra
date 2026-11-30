@@ -1,0 +1,71 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.paint.help
+-- jclass UpdateMyFontProperties extends Object
+-- jfield UpdateMyFontProperties actionStringArray keymappingBeginWidthArray actionStringDeltaXArray inputDeltaXArray sepArray sepWidthArray charHeight
+UpdateMyFontProperties__sinit = global(int64, 0)
+terra UpdateMyFontProperties__clinit() : int64
+    if (UpdateMyFontProperties__sinit ~= 0) then
+        return 0
+    end
+    UpdateMyFontProperties__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra UpdateMyFontProperties__initFields(this : int64) : int64
+    UpdateMyFontProperties__uset_actionStringArray(this, jm_getArrayInstance_0(StringUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    UpdateMyFontProperties__uset_keymappingBeginWidthArray(this, jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    UpdateMyFontProperties__uset_actionStringDeltaXArray(this, jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    UpdateMyFontProperties__uset_inputDeltaXArray(this, jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    UpdateMyFontProperties__uset_sepArray(this, jgetf_ONE_EMPTY_STRING_ARRAY_OF_ARRAYS(StringUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    UpdateMyFontProperties__uset_sepWidthArray(this, jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra UpdateMyFontProperties__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return UpdateMyFontProperties__initFields(this)
+end
+terra UpdateMyFontProperties__new_0() : int64
+    UpdateMyFontProperties__clinit()
+    var this : int64 = jnew(jcid_UpdateMyFontProperties, jsize_UpdateMyFontProperties)
+    UpdateMyFontProperties__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+

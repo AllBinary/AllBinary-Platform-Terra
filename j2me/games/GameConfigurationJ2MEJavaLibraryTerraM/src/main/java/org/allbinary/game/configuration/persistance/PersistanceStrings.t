@@ -1,0 +1,107 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2025 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.configuration.persistance
+-- jclass PersistanceStrings extends Object
+-- jfield PersistanceStrings SAVING NUMBER_OF_RECORDS LOADING_ID LOAD_ALL DELETING_WITH_ID CLOSING_RECORDSTORE NOT_SAVING ERROR_LOADING ERROR_LOADING_ID ID GAME_ACTION_INPUT
+PersistanceStrings__sinit = global(int64, 0)
+PersistanceStrings__sv_instance = global(int64, 0)
+terra PersistanceStrings__sget_instance() : int64
+    PersistanceStrings__clinit()
+    return PersistanceStrings__sv_instance
+end
+terra PersistanceStrings__sset_instance(v : int64) : int64
+    PersistanceStrings__clinit()
+    PersistanceStrings__sv_instance = v
+    return v
+end
+terra PersistanceStrings__clinit() : int64
+    if (PersistanceStrings__sinit ~= 0) then
+        return 0
+    end
+    PersistanceStrings__sinit = 1
+    Object__clinit()
+    PersistanceStrings__sv_instance = PersistanceStrings__new_0()
+    return 0
+end
+terra PersistanceStrings__initFields(this : int64) : int64
+    PersistanceStrings__uset_SAVING(this, jr_str("Saving: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    PersistanceStrings__uset_NUMBER_OF_RECORDS(this, jr_str("Number of records: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    PersistanceStrings__uset_LOADING_ID(this, jr_str("Loading data with id: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    PersistanceStrings__uset_LOAD_ALL(this, jr_str("loadAll"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    PersistanceStrings__uset_DELETING_WITH_ID(this, jr_str("Deleting data with id: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    PersistanceStrings__uset_CLOSING_RECORDSTORE(this, jr_str("Closing RecordStore"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    PersistanceStrings__uset_NOT_SAVING(this, jr_str("Not Saving: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    PersistanceStrings__uset_ERROR_LOADING(this, jr_str("Error Loading gameActionInput: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    PersistanceStrings__uset_ERROR_LOADING_ID(this, jr_str("Error Loading id: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    PersistanceStrings__uset_ID(this, jr_str(" id: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    PersistanceStrings__uset_GAME_ACTION_INPUT(this, jr_str(" GameActionInput: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra PersistanceStrings__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return PersistanceStrings__initFields(this)
+end
+terra PersistanceStrings__new_0() : int64
+    PersistanceStrings__clinit()
+    var this : int64 = jnew(jcid_PersistanceStrings, jsize_PersistanceStrings)
+    PersistanceStrings__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra PersistanceStrings__s_getInstance_0() : int64
+    PersistanceStrings__clinit()
+    do return PersistanceStrings__sget_instance() end
+    return 0
+end
+

@@ -1,0 +1,105 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.layer.hud.basic
+-- jclass LapWidget extends BasicHud
+-- jfield LapWidget LAP_STR OF_STR string
+LapWidget__sinit = global(int64, 0)
+terra LapWidget__clinit() : int64
+    if (LapWidget__sinit ~= 0) then
+        return 0
+    end
+    LapWidget__sinit = 1
+    BasicHud__clinit()
+    return 0
+end
+terra LapWidget__initFields(this : int64) : int64
+    LapWidget__uset_LAP_STR(this, jr_str("Lap "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    LapWidget__uset_OF_STR(this, jr_str(" of "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    LapWidget__uset_string(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra LapWidget__init_3(this : int64, p_location : int64, p_direction : int64, p_basicColor : int64) : int64
+    var l_location : int64 = p_location
+    var l_direction : int64 = p_direction
+    var l_basicColor : int64 = p_basicColor
+    BasicHud__init_4(this, l_location, l_direction, 2, l_basicColor)
+    if (jexc ~= 0) then
+        return 0
+    end
+    LapWidget__initFields(this)
+    LapWidget__uset_updateMaxHeight(this, 15)
+    LapWidget__uset_updateMaxWidth(this, 40)
+    return 0
+end
+terra LapWidget__new_3(p_location : int64, p_direction : int64, p_basicColor : int64) : int64
+    LapWidget__clinit()
+    var this : int64 = jnew(jcid_LapWidget, jsize_LapWidget)
+    LapWidget__init_3(this, p_location, p_direction, p_basicColor)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra LapWidget__m_update_1__pO(this : int64, p_lapInfo : int64) : int64
+    var l_lapInfo : int64 = p_lapInfo
+    var l_stringBuffer : int64 = StringMaker__new_0()
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(this))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(this))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo))
+    if (jexc ~= 0) then
+        return 0
+    end
+    LapWidget__uset_string(this, jm_toString_0(l_stringBuffer))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra LapWidget__m_paint_1__pO(this : int64, p_graphics : int64) : int64
+    var l_graphics : int64 = p_graphics
+    BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+

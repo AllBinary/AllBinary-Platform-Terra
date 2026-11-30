@@ -1,0 +1,40 @@
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.input
+-- jclass CompleteMotionGestureInputEventListener extends Object implements CompleteMotionGestureInputEventListenerInterface
+CompleteMotionGestureInputEventListener__sinit = global(int64, 0)
+terra CompleteMotionGestureInputEventListener__clinit() : int64
+    if (CompleteMotionGestureInputEventListener__sinit ~= 0) then
+        return 0
+    end
+    CompleteMotionGestureInputEventListener__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra CompleteMotionGestureInputEventListener__initFields(this : int64) : int64
+    return 0
+end
+terra CompleteMotionGestureInputEventListener__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return CompleteMotionGestureInputEventListener__initFields(this)
+end
+terra CompleteMotionGestureInputEventListener__new_0() : int64
+    CompleteMotionGestureInputEventListener__clinit()
+    var this : int64 = jnew(jcid_CompleteMotionGestureInputEventListener, jsize_CompleteMotionGestureInputEventListener)
+    CompleteMotionGestureInputEventListener__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra CompleteMotionGestureInputEventListener__m_onEvent_1__pO(this : int64, p_eventObject : int64) : int64
+    var l_eventObject : int64 = p_eventObject
+    return 0
+end
+terra CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this : int64, p_completeMotionGestureInputEvent : int64) : int64
+    var l_completeMotionGestureInputEvent : int64 = p_completeMotionGestureInputEvent
+    return 0
+end
+

@@ -1,0 +1,83 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.layer.pickup
+-- jclass PickupLayerCircularStaticPool extends AllBinaryLayerCircularPool
+PickupLayerCircularStaticPool__sinit = global(int64, 0)
+PickupLayerCircularStaticPool__sv_SINGLETON = global(int64, 0)
+terra PickupLayerCircularStaticPool__sget_SINGLETON() : int64
+    PickupLayerCircularStaticPool__clinit()
+    return PickupLayerCircularStaticPool__sv_SINGLETON
+end
+terra PickupLayerCircularStaticPool__sset_SINGLETON(v : int64) : int64
+    PickupLayerCircularStaticPool__clinit()
+    PickupLayerCircularStaticPool__sv_SINGLETON = v
+    return v
+end
+terra PickupLayerCircularStaticPool__clinit() : int64
+    if (PickupLayerCircularStaticPool__sinit ~= 0) then
+        return 0
+    end
+    PickupLayerCircularStaticPool__sinit = 1
+    AllBinaryLayerCircularPool__clinit()
+    PickupLayerCircularStaticPool__sv_SINGLETON = PickupLayerCircularStaticPool__new_0()
+    return 0
+end
+terra PickupLayerCircularStaticPool__initFields(this : int64) : int64
+    return 0
+end
+terra PickupLayerCircularStaticPool__init_0(this : int64) : int64
+    AllBinaryLayerCircularPool__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    PickupLayerCircularStaticPool__initFields(this)
+    return 0
+end
+terra PickupLayerCircularStaticPool__new_0() : int64
+    PickupLayerCircularStaticPool__clinit()
+    var this : int64 = jnew(jcid_PickupLayerCircularStaticPool, jsize_PickupLayerCircularStaticPool)
+    PickupLayerCircularStaticPool__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra PickupLayerCircularStaticPool__s_getInstance_0() : int64
+    PickupLayerCircularStaticPool__clinit()
+    do return PickupLayerCircularStaticPool__sget_SINGLETON() end
+    return 0
+end
+terra PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(this : int64, p_pickedUpLayerInterfaceFactoryInterface : int64, p_x : int64, p_y : int64, p_z : int64) : int64
+    var l_pickedUpLayerInterfaceFactoryInterface : int64 = p_pickedUpLayerInterfaceFactoryInterface
+    var l_x : int64 = p_x
+    var l_y : int64 = p_y
+    var l_z : int64 = p_z
+    var l_pickupLayer : int64 = jm_getNextInstance_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_initXYZ_3__hIII(l_pickupLayer, l_x, l_y, l_z)
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_init_2__hOU(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface))
+    if (jexc ~= 0) then
+        return 0
+    end
+    do return l_pickupLayer end
+    return 0
+end
+

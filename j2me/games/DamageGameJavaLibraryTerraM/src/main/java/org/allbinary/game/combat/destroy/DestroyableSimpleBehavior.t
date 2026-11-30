@@ -1,0 +1,69 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.combat.destroy
+-- jclass DestroyableSimpleBehavior extends DestroyableBaseBehavior
+-- jfield DestroyableSimpleBehavior ownerLayer destroyed
+DestroyableSimpleBehavior__sinit = global(int64, 0)
+terra DestroyableSimpleBehavior__clinit() : int64
+    if (DestroyableSimpleBehavior__sinit ~= 0) then
+        return 0
+    end
+    DestroyableSimpleBehavior__sinit = 1
+    DestroyableBaseBehavior__clinit()
+    return 0
+end
+terra DestroyableSimpleBehavior__initFields(this : int64) : int64
+    DestroyableSimpleBehavior__uset_destroyed(this, 0)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra DestroyableSimpleBehavior__init_1(this : int64, p_ownerLayer : int64) : int64
+    var l_ownerLayer : int64 = p_ownerLayer
+    DestroyableBaseBehavior__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    DestroyableSimpleBehavior__initFields(this)
+    DestroyableSimpleBehavior__uset_ownerLayer(this, l_ownerLayer)
+    return 0
+end
+terra DestroyableSimpleBehavior__new_1(p_ownerLayer : int64) : int64
+    DestroyableSimpleBehavior__clinit()
+    var this : int64 = jnew(jcid_DestroyableSimpleBehavior, jsize_DestroyableSimpleBehavior)
+    DestroyableSimpleBehavior__init_1(this, p_ownerLayer)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra DestroyableSimpleBehavior__m_isDestroyed_0(this : int64) : int64
+    do return DestroyableSimpleBehavior__uget_destroyed(this) end
+    return 0
+end
+terra DestroyableSimpleBehavior__m_setDestroyed_1__pZ(this : int64, p_destroyed : int64) : int64
+    var l_destroyed : int64 = p_destroyed
+    DestroyableSimpleBehavior__uset_destroyed(this, l_destroyed)
+    if jt(jm_isDestroyed_0(this)) then
+        jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), DestroyableSimpleBehavior__uget_ownerLayer(this))
+        if (jexc ~= 0) then
+            return 0
+        end
+    end
+    return 0
+end
+

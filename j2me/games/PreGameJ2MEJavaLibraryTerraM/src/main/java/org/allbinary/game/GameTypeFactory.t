@@ -1,0 +1,83 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game
+-- jclass GameTypeFactory extends Object
+-- jfield GameTypeFactory NULL_GAME_TYPE_ARRAY NONE SINGLE_PLAYER MULTI_PLAYER BOT
+GameTypeFactory__sinit = global(int64, 0)
+GameTypeFactory__sv_instance = global(int64, 0)
+terra GameTypeFactory__sget_instance() : int64
+    GameTypeFactory__clinit()
+    return GameTypeFactory__sv_instance
+end
+terra GameTypeFactory__sset_instance(v : int64) : int64
+    GameTypeFactory__clinit()
+    GameTypeFactory__sv_instance = v
+    return v
+end
+terra GameTypeFactory__clinit() : int64
+    if (GameTypeFactory__sinit ~= 0) then
+        return 0
+    end
+    GameTypeFactory__sinit = 1
+    Object__clinit()
+    GameTypeFactory__sv_instance = GameTypeFactory__new_0()
+    return 0
+end
+terra GameTypeFactory__initFields(this : int64) : int64
+    GameTypeFactory__uset_NULL_GAME_TYPE_ARRAY(this, jr_newArray(0))
+    if (jexc ~= 0) then
+        return 0
+    end
+    GameTypeFactory__uset_NONE(this, GameType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())))
+    if (jexc ~= 0) then
+        return 0
+    end
+    GameTypeFactory__uset_SINGLE_PLAYER(this, GameType__new_1(jr_str("Single Player")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    GameTypeFactory__uset_MULTI_PLAYER(this, GameType__new_1(jr_str("Multi Player")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    GameTypeFactory__uset_BOT(this, GameType__new_1(jr_str("Artificial Player")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra GameTypeFactory__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return GameTypeFactory__initFields(this)
+end
+terra GameTypeFactory__new_0() : int64
+    GameTypeFactory__clinit()
+    var this : int64 = jnew(jcid_GameTypeFactory, jsize_GameTypeFactory)
+    GameTypeFactory__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra GameTypeFactory__s_getInstance_0() : int64
+    GameTypeFactory__clinit()
+    do return GameTypeFactory__sget_instance() end
+    return 0
+end
+

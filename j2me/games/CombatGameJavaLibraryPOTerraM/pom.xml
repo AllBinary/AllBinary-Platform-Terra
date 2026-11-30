@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMTerra</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMTerra</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryTerraM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryTerraM</module>
+
+        <module>../../../physics/MovementJavaLibraryTerraM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryTerraM</module>
+        <module>../../games/PickupGameJavaLibraryTerraM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryTerraM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryTerraM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryTerraM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryTerraM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryTerraM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryTerraM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryTerraM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryTerraM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryTerraM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryTerraM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryTerraM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryTerraM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryTerraM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryTerraM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryTerraM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryTerraM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryTerraM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryTerraM</module>
+        <module>../../games/CollisionLibraryTerraM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryTerraM</module>
+
+        <module>../../games/PickupLayerJavaLibraryTerraM</module>
+
+        <module>../../games/DamageGameJavaLibraryTerraM</module>
+        <module>../../games/DropJavaLibraryTerraM</module>
+        <module>../../games/WeaponLayerJavaLibraryTerraM</module>
+
+        <module>../../games/CombatGameJavaLibraryTerraM</module>
+        <module>../../games/LifeJavaLibraryTerraM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryTerraM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryTerraM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryTerraM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryTerraM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryTerraM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryTerraM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryTerraM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryTerraM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackTerraP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workterra/j2me/games/strategy/rts/RTSGameJavaLibraryTerraP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryTerraP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryTerraM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryTerraM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryTerraM</module>
+
+        <module>../../input/TrackingEventJavaLibraryTerraM</module>
+        <module>../../../game/behavior/BehaviorLibraryTerraP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryTerraP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryTerraM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryTerraM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryTerraM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryTerraM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

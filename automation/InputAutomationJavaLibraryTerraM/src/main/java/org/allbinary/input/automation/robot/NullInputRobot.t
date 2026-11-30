@@ -1,0 +1,195 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.input.automation.robot
+-- jclass NullInputRobot extends AbstractInputRobot implements InputRobotInterface
+-- jfield NullInputRobot logUtil
+NullInputRobot__sinit = global(int64, 0)
+NullInputRobot__sv_LIBRARY_NAME = global(int64, 0)
+terra NullInputRobot__sget_LIBRARY_NAME() : int64
+    NullInputRobot__clinit()
+    return NullInputRobot__sv_LIBRARY_NAME
+end
+terra NullInputRobot__sset_LIBRARY_NAME(v : int64) : int64
+    NullInputRobot__clinit()
+    NullInputRobot__sv_LIBRARY_NAME = v
+    return v
+end
+NullInputRobot__sv_NAME = global(int64, 0)
+terra NullInputRobot__sget_NAME() : int64
+    NullInputRobot__clinit()
+    return NullInputRobot__sv_NAME
+end
+terra NullInputRobot__sset_NAME(v : int64) : int64
+    NullInputRobot__clinit()
+    NullInputRobot__sv_NAME = v
+    return v
+end
+terra NullInputRobot__clinit() : int64
+    if (NullInputRobot__sinit ~= 0) then
+        return 0
+    end
+    NullInputRobot__sinit = 1
+    AbstractInputRobot__clinit()
+    NullInputRobot__sv_LIBRARY_NAME = jr_str("null")
+    NullInputRobot__sv_NAME = jr_str("NULL")
+    return 0
+end
+terra NullInputRobot__initFields(this : int64) : int64
+    NullInputRobot__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra NullInputRobot__init_0(this : int64) : int64
+    AbstractInputRobot__init_1(this, 0)
+    if (jexc ~= 0) then
+        return 0
+    end
+    NullInputRobot__initFields(this)
+    return 0
+end
+terra NullInputRobot__new_0() : int64
+    NullInputRobot__clinit()
+    var this : int64 = jnew(jcid_NullInputRobot, jsize_NullInputRobot)
+    NullInputRobot__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra NullInputRobot__m_getName_0(this : int64) : int64
+    do return NullInputRobot__sget_NAME() end
+    return 0
+end
+terra NullInputRobot__m_getHelpSet_0(this : int64) : int64
+    do return 0 end
+    return 0
+end
+terra NullInputRobot__m_getMousePoint_0(this : int64) : int64
+    do return PointFactory__s_getInstance_2__hII(0, 0) end
+    return 0
+end
+terra NullInputRobot__m_keyPress_1__pO(this : int64, p_keycode : int64) : int64
+    var l_keycode : int64 = p_keycode
+    jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str("KeyCode: "), jr_strOf(l_keycode)), this, jr_str("keyPress"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra NullInputRobot__m_keyRelease_1__pO(this : int64, p_keycode : int64) : int64
+    var l_keycode : int64 = p_keycode
+    jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str("KeyCode: "), jr_strOf(l_keycode)), this, jr_str("keyRelease"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra NullInputRobot__m_mouseMove_2__pOO(this : int64, p_x : int64, p_y : int64) : int64
+    var l_x : int64 = p_x
+    var l_y : int64 = p_y
+    jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("X: "), jr_strOf(l_x)), jr_str(" Y: ")), jr_strOf(l_y)), this, jr_str("mouseMove"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra NullInputRobot__m_mousePress_1__pO(this : int64, p_buttons : int64) : int64
+    var l_buttons : int64 = p_buttons
+    jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str("Buttons: "), jr_strOf(l_buttons)), this, jr_str("mousePress"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra NullInputRobot__m_mouseRelease_1__pO(this : int64, p_buttons : int64) : int64
+    var l_buttons : int64 = p_buttons
+    jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str("Buttons: "), jr_strOf(l_buttons)), this, jr_str("mouseRelease"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra NullInputRobot__m_createScreenCapture_1__pO(this : int64, p_screenRect : int64) : int64
+    var l_screenRect : int64 = p_screenRect
+    do return 0 end
+    return 0
+end
+terra NullInputRobot__m_delay_1__pO(this : int64, p_ms : int64) : int64
+    var l_ms : int64 = p_ms
+    return 0
+end
+terra NullInputRobot__m_getAutoDelay_0(this : int64) : int64
+    do return ((-1)) end
+    return 0
+end
+terra NullInputRobot__m_getPixelColor_2__pOO(this : int64, p_x : int64, p_y : int64) : int64
+    var l_x : int64 = p_x
+    var l_y : int64 = p_y
+    do return 0 end
+    return 0
+end
+terra NullInputRobot__m_isAutoWaitForIdle_0(this : int64) : int64
+    do return 0 end
+    return 0
+end
+terra NullInputRobot__m_mouseWheel_1__pO(this : int64, p_wheelAmt : int64) : int64
+    var l_wheelAmt : int64 = p_wheelAmt
+    return 0
+end
+terra NullInputRobot__m_setAutoDelay_1__pO(this : int64, p_ms : int64) : int64
+    var l_ms : int64 = p_ms
+    return 0
+end
+terra NullInputRobot__m_setAutoWaitForIdle_1__pZ(this : int64, p_isOn : int64) : int64
+    var l_isOn : int64 = p_isOn
+    return 0
+end
+terra NullInputRobot__m_toString_0(this : int64) : int64
+    do return jr_str("DirectXWindowsInputRobot") end
+    return 0
+end
+terra NullInputRobot__m_waitForIdle_0(this : int64) : int64
+    return 0
+end
+terra NullInputRobot__m_mouseMove_1__pO(this : int64, p_point : int64) : int64
+    var l_point : int64 = p_point
+    AbstractInputRobot__m_mouseMove_1__hO(this, l_point)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra NullInputRobot__m_mouseMoveToTarget_1__pO(this : int64, p_rectangle : int64) : int64
+    var l_rectangle : int64 = p_rectangle
+    AbstractInputRobot__m_mouseMoveToTarget_1__hO(this, l_rectangle)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra NullInputRobot__m_mouseMoveToTarget_3__pOOO(this : int64, p_rectangle : int64, p_x : int64, p_y : int64) : int64
+    var l_rectangle : int64 = p_rectangle
+    var l_x : int64 = p_x
+    var l_y : int64 = p_y
+    AbstractInputRobot__m_mouseMoveToTarget_3__hOOO(this, l_rectangle, l_x, l_y)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+

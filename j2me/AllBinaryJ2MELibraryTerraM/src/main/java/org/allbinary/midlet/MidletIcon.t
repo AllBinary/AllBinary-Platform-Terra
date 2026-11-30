@@ -1,0 +1,57 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.midlet
+-- jclass MidletIcon extends Object
+MidletIcon__sinit = global(int64, 0)
+MidletIcon__sv_RESOURCE = global(int64, 0)
+terra MidletIcon__sget_RESOURCE() : int64
+    MidletIcon__clinit()
+    return MidletIcon__sv_RESOURCE
+end
+terra MidletIcon__sset_RESOURCE(v : int64) : int64
+    MidletIcon__clinit()
+    MidletIcon__sv_RESOURCE = v
+    return v
+end
+terra MidletIcon__clinit() : int64
+    if (MidletIcon__sinit ~= 0) then
+        return 0
+    end
+    MidletIcon__sinit = 1
+    Object__clinit()
+    MidletIcon__sv_RESOURCE = jr_str("icon")
+    return 0
+end
+terra MidletIcon__initFields(this : int64) : int64
+    return 0
+end
+terra MidletIcon__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return MidletIcon__initFields(this)
+end
+terra MidletIcon__new_0() : int64
+    MidletIcon__clinit()
+    var this : int64 = jnew(jcid_MidletIcon, jsize_MidletIcon)
+    MidletIcon__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+

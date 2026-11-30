@@ -1,0 +1,95 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.system.os
+-- jclass SystemProperties extends Object
+-- jfield SystemProperties OS_NAME OS_ARCH OS_VERSION
+SystemProperties__sinit = global(int64, 0)
+SystemProperties__sv_instance = global(int64, 0)
+terra SystemProperties__sget_instance() : int64
+    SystemProperties__clinit()
+    return SystemProperties__sv_instance
+end
+terra SystemProperties__sset_instance(v : int64) : int64
+    SystemProperties__clinit()
+    SystemProperties__sv_instance = v
+    return v
+end
+terra SystemProperties__clinit() : int64
+    if (SystemProperties__sinit ~= 0) then
+        return 0
+    end
+    SystemProperties__sinit = 1
+    Object__clinit()
+    SystemProperties__sv_instance = SystemProperties__new_0()
+    return 0
+end
+terra SystemProperties__initFields(this : int64) : int64
+    SystemProperties__uset_OS_NAME(this, jr_str("os.name"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    SystemProperties__uset_OS_ARCH(this, jr_str("os.arch"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    SystemProperties__uset_OS_VERSION(this, jr_str("os.version"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra SystemProperties__s_getInstance_0() : int64
+    SystemProperties__clinit()
+    do return SystemProperties__sget_instance() end
+    return 0
+end
+terra SystemProperties__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    SystemProperties__initFields(this)
+    return 0
+end
+terra SystemProperties__new_0() : int64
+    SystemProperties__clinit()
+    var this : int64 = jnew(jcid_SystemProperties, jsize_SystemProperties)
+    SystemProperties__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra SystemProperties__m_getName_0(this : int64) : int64
+    do return SystemProperties__uget_OS_NAME(this) end
+    return 0
+end
+terra SystemProperties__m_getArch_0(this : int64) : int64
+    do return SystemProperties__uget_OS_ARCH(this) end
+    return 0
+end
+terra SystemProperties__m_getVersion_0(this : int64) : int64
+    do return SystemProperties__uget_OS_VERSION(this) end
+    return 0
+end
+terra SystemProperties__m_getUserHomePath_0(this : int64) : int64
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+

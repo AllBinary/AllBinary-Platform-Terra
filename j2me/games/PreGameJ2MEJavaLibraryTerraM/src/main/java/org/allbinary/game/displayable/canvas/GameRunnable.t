@@ -1,0 +1,74 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.displayable.canvas
+-- jclass GameRunnable extends Object implements Runnable
+-- jfield GameRunnable WAIT FAST waitInMillis
+GameRunnable__sinit = global(int64, 0)
+terra GameRunnable__clinit() : int64
+    if (GameRunnable__sinit ~= 0) then
+        return 0
+    end
+    GameRunnable__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra GameRunnable__initFields(this : int64) : int64
+    GameRunnable__uset_WAIT(this, 240)
+    if (jexc ~= 0) then
+        return 0
+    end
+    GameRunnable__uset_FAST(this, 60)
+    if (jexc ~= 0) then
+        return 0
+    end
+    GameRunnable__uset_waitInMillis(this, GameRunnable__uget_WAIT(this))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra GameRunnable__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    GameRunnable__initFields(this)
+    return 0
+end
+terra GameRunnable__new_0() : int64
+    GameRunnable__clinit()
+    var this : int64 = jnew(jcid_GameRunnable, jsize_GameRunnable)
+    GameRunnable__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra GameRunnable__m_run_0(this : int64) : int64
+    jm_process_0(DisplayInfoSingleton__s_getInstance_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra GameRunnable__m_processLoopSleep_0(this : int64) : int64
+    Thread__s_sleep_1__hL(GameRunnable__uget_waitInMillis(this))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+

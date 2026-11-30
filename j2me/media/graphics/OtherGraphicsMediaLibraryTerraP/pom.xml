@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPTerra</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPTerra</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryTerraM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryTerraM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryTerraM</module>
+
+        <module>../../graphics/VectorJavaLibraryTerraM</module>
+
+        <module>../../graphics/BoundsJavaLibraryTerraM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryTerraM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryTerraM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryTerraM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryTerraM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workterra/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryTerraM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workterra/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryTerraM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryTerraM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryTerraM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryTerraM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryTerraM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryTerraM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workterra/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryTerraM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryTerraM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryTerraM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryTerraM</module>
+
+    </modules>
+
+</project>
+

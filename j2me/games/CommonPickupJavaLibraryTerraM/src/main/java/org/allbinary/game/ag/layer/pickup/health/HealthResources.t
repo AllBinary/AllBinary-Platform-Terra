@@ -1,0 +1,68 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.ag.layer.pickup.health
+-- jclass HealthResources extends Object
+-- jfield HealthResources RESOURCE
+HealthResources__sinit = global(int64, 0)
+HealthResources__sv_SINGLETON = global(int64, 0)
+terra HealthResources__sget_SINGLETON() : int64
+    HealthResources__clinit()
+    return HealthResources__sv_SINGLETON
+end
+terra HealthResources__sset_SINGLETON(v : int64) : int64
+    HealthResources__clinit()
+    HealthResources__sv_SINGLETON = v
+    return v
+end
+terra HealthResources__clinit() : int64
+    if (HealthResources__sinit ~= 0) then
+        return 0
+    end
+    HealthResources__sinit = 1
+    Object__clinit()
+    HealthResources__sv_SINGLETON = HealthResources__new_0()
+    return 0
+end
+terra HealthResources__initFields(this : int64) : int64
+    HealthResources__uset_RESOURCE(this, jr_str("health_drop_20_by_20.png"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra HealthResources__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    HealthResources__initFields(this)
+    return 0
+end
+terra HealthResources__new_0() : int64
+    HealthResources__clinit()
+    var this : int64 = jnew(jcid_HealthResources, jsize_HealthResources)
+    HealthResources__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra HealthResources__s_getInstance_0() : int64
+    HealthResources__clinit()
+    do return HealthResources__sget_SINGLETON() end
+    return 0
+end
+

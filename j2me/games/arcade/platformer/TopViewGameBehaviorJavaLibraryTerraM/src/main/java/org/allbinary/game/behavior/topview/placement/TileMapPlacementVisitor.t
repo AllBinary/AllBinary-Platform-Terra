@@ -1,0 +1,51 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2022 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.behavior.topview.placement
+-- jclass TileMapPlacementVisitor extends Object
+TileMapPlacementVisitor__sinit = global(int64, 0)
+terra TileMapPlacementVisitor__clinit() : int64
+    if (TileMapPlacementVisitor__sinit ~= 0) then
+        return 0
+    end
+    TileMapPlacementVisitor__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra TileMapPlacementVisitor__initFields(this : int64) : int64
+    return 0
+end
+terra TileMapPlacementVisitor__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return TileMapPlacementVisitor__initFields(this)
+end
+terra TileMapPlacementVisitor__new_0() : int64
+    TileMapPlacementVisitor__clinit()
+    var this : int64 = jnew(jcid_TileMapPlacementVisitor, jsize_TileMapPlacementVisitor)
+    TileMapPlacementVisitor__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra TileMapPlacementVisitor__m_visit_2__pOA(this : int64, p_lastMap : int64, p_mapData : int64) : int64
+    var l_lastMap : int64 = p_lastMap
+    var l_mapData : int64 = p_mapData
+    return 0
+end
+

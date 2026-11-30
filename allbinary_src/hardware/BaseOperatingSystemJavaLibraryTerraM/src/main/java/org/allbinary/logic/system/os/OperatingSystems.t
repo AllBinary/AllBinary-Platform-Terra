@@ -1,0 +1,121 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.system.os
+-- jclass OperatingSystems extends Object
+-- jfield OperatingSystems LINUX WINDOWS SOLARIS WINDOWS2000 WINDOWS_NT WINDOWS_10 WINDOWS_11 WINDOWS_VISTA WINDOWS_XP ANDROID HARMONY unknownSpecificOSAllowed
+OperatingSystems__sinit = global(int64, 0)
+OperatingSystems__sv_instance = global(int64, 0)
+terra OperatingSystems__sget_instance() : int64
+    OperatingSystems__clinit()
+    return OperatingSystems__sv_instance
+end
+terra OperatingSystems__sset_instance(v : int64) : int64
+    OperatingSystems__clinit()
+    OperatingSystems__sv_instance = v
+    return v
+end
+terra OperatingSystems__clinit() : int64
+    if (OperatingSystems__sinit ~= 0) then
+        return 0
+    end
+    OperatingSystems__sinit = 1
+    Object__clinit()
+    OperatingSystems__sv_instance = OperatingSystems__new_0()
+    return 0
+end
+terra OperatingSystems__initFields(this : int64) : int64
+    OperatingSystems__uset_LINUX(this, jr_str("Linux"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_WINDOWS(this, jr_str("Windows"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_SOLARIS(this, jr_str("Solaris"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_WINDOWS2000(this, jr_str("Windows 2000"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_WINDOWS_NT(this, jr_str("Windows NT"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_WINDOWS_10(this, jr_str("Windows 10"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_WINDOWS_11(this, jr_str("Windows 11"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_WINDOWS_VISTA(this, jr_str("Windows Vista"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_WINDOWS_XP(this, jr_str("Windows XP"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_ANDROID(this, OperatingSystems__uget_LINUX(this))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_HARMONY(this, jr_str("HarmonyOS"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__uset_unknownSpecificOSAllowed(this, 1)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra OperatingSystems__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    OperatingSystems__initFields(this)
+    return 0
+end
+terra OperatingSystems__new_0() : int64
+    OperatingSystems__clinit()
+    var this : int64 = jnew(jcid_OperatingSystems, jsize_OperatingSystems)
+    OperatingSystems__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra OperatingSystems__m_isUnknownSpecificOSAllowed_0(this : int64) : int64
+    do return OperatingSystems__uget_unknownSpecificOSAllowed(this) end
+    return 0
+end
+terra OperatingSystems__m_setUnknownSpecificOSAllowed_1__pZ(this : int64, p_aUnknownSpecificOSAllowed : int64) : int64
+    var l_aUnknownSpecificOSAllowed : int64 = p_aUnknownSpecificOSAllowed
+    OperatingSystems__uset_unknownSpecificOSAllowed(this, l_aUnknownSpecificOSAllowed)
+    return 0
+end
+terra OperatingSystems__s_getInstance_0() : int64
+    OperatingSystems__clinit()
+    do return OperatingSystems__sget_instance() end
+    return 0
+end
+

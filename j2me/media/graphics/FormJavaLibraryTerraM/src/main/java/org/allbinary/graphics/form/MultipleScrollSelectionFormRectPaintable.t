@@ -1,0 +1,58 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.graphics.form
+-- jclass MultipleScrollSelectionFormRectPaintable extends Paintable
+-- jfield MultipleScrollSelectionFormRectPaintable multipleScrollSelectionForm
+MultipleScrollSelectionFormRectPaintable__sinit = global(int64, 0)
+terra MultipleScrollSelectionFormRectPaintable__clinit() : int64
+    if (MultipleScrollSelectionFormRectPaintable__sinit ~= 0) then
+        return 0
+    end
+    MultipleScrollSelectionFormRectPaintable__sinit = 1
+    Paintable__clinit()
+    return 0
+end
+terra MultipleScrollSelectionFormRectPaintable__initFields(this : int64) : int64
+    return 0
+end
+terra MultipleScrollSelectionFormRectPaintable__init_1(this : int64, p_multipleScrollSelectionForm : int64) : int64
+    var l_multipleScrollSelectionForm : int64 = p_multipleScrollSelectionForm
+    Paintable__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    MultipleScrollSelectionFormRectPaintable__initFields(this)
+    MultipleScrollSelectionFormRectPaintable__uset_multipleScrollSelectionForm(this, l_multipleScrollSelectionForm)
+    return 0
+end
+terra MultipleScrollSelectionFormRectPaintable__new_1(p_multipleScrollSelectionForm : int64) : int64
+    MultipleScrollSelectionFormRectPaintable__clinit()
+    var this : int64 = jnew(jcid_MultipleScrollSelectionFormRectPaintable, jsize_MultipleScrollSelectionFormRectPaintable)
+    MultipleScrollSelectionFormRectPaintable__init_1(this, p_multipleScrollSelectionForm)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra MultipleScrollSelectionFormRectPaintable__m_paint_1__pO(this : int64, p_graphics : int64) : int64
+    var l_graphics : int64 = p_graphics
+    jm_fillRect_1__hO(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+

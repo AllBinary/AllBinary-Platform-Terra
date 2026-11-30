@@ -1,0 +1,309 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2006 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.layer
+-- jclass AllBinaryTiledLayer extends Layer implements NamedInterface PaintableInterface
+-- jfield AllBinaryTiledLayer cellWidth cellHeight halfWidth halfHeight halfCellWidth halfCellHeight dataId
+AllBinaryTiledLayer__sinit = global(int64, 0)
+terra AllBinaryTiledLayer__clinit() : int64
+    if (AllBinaryTiledLayer__sinit ~= 0) then
+        return 0
+    end
+    AllBinaryTiledLayer__sinit = 1
+    Layer__clinit()
+    return 0
+end
+terra AllBinaryTiledLayer__initFields(this : int64) : int64
+    return 0
+end
+terra AllBinaryTiledLayer__init_5(this : int64, p_dataId : int64, p_width : int64, p_height : int64, p_cellWidth : int64, p_cellHeight : int64) : int64
+    var l_dataId : int64 = p_dataId
+    var l_width : int64 = p_width
+    var l_height : int64 = p_height
+    var l_cellWidth : int64 = p_cellWidth
+    var l_cellHeight : int64 = p_cellHeight
+    Layer__init_2(this, 0, 0)
+    if (jexc ~= 0) then
+        return 0
+    end
+    AllBinaryTiledLayer__initFields(this)
+    AllBinaryTiledLayer__uset_dataId(this, l_dataId)
+    jm_setLayerWidth_1__hI(this, l_width)
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_setLayerHeight_1__hI(this, l_height)
+    if (jexc ~= 0) then
+        return 0
+    end
+    Layer__m_setPosition_3__hIII(this, 0, 0, 0)
+    if (jexc ~= 0) then
+        return 0
+    end
+    AllBinaryTiledLayer__uset_cellWidth(this, l_cellWidth)
+    AllBinaryTiledLayer__uset_cellHeight(this, l_cellHeight)
+    AllBinaryTiledLayer__uset_halfWidth(this, (jishr(jm_getWidth_0(this), 1)))
+    if (jexc ~= 0) then
+        return 0
+    end
+    AllBinaryTiledLayer__uset_halfHeight(this, (jishr(jm_getHeight_0(this), 1)))
+    if (jexc ~= 0) then
+        return 0
+    end
+    AllBinaryTiledLayer__uset_halfCellWidth(this, (jishr(l_cellWidth, 1)))
+    AllBinaryTiledLayer__uset_halfCellHeight(this, (jishr(l_cellHeight, 1)))
+    return 0
+end
+terra AllBinaryTiledLayer__new_5(p_dataId : int64, p_width : int64, p_height : int64, p_cellWidth : int64, p_cellHeight : int64) : int64
+    AllBinaryTiledLayer__clinit()
+    var this : int64 = jnew(jcid_AllBinaryTiledLayer, jsize_AllBinaryTiledLayer)
+    AllBinaryTiledLayer__init_5(this, p_dataId, p_width, p_height, p_cellWidth, p_cellHeight)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra AllBinaryTiledLayer__m_setCells_1__pA(this : int64, p_mapTwoDArray : int64) : int64
+    var l_mapTwoDArray : int64 = p_mapTwoDArray
+    var l_stringBuffer : int64 = StringMaker__new_0()
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_append_1__hS(l_stringBuffer, jr_str("Start: r: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_appendint_1__hI(l_stringBuffer, jr_alen(l_mapTwoDArray))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_append_1__hS(l_stringBuffer, jr_str(" c: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_appendint_1__hI(l_stringBuffer, jr_alen(jr_aget(l_mapTwoDArray, 0)))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_append_1__hS(l_stringBuffer, jr_str(" rows: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_appendint_1__hI(l_stringBuffer, jm_getRows_0(this))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_append_1__hS(l_stringBuffer, jr_str(" columns: "))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_appendint_1__hI(l_stringBuffer, jm_getColumns_0(this))
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_putF_3__hSOS(AllBinaryTiledLayer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("setCells"))
+    if (jexc ~= 0) then
+        return 0
+    end
+    var l_rows : int64 = jm_getRows_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    var l_columns : int64 = jm_getColumns_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    do
+        var l_col : int64 = 0
+        var jfirst_N70274 : bool = true
+        while true do
+            if (not jfirst_N70274) then
+                l_col = ji((l_col + 1))
+            end
+            jfirst_N70274 = false
+            if (not jt(jb((l_col < l_columns)))) then
+                break
+            end
+            do
+                var l_row : int64 = 0
+                var jfirst_N70282 : bool = true
+                while true do
+                    if (not jfirst_N70282) then
+                        l_row = ji((l_row + 1))
+                    end
+                    jfirst_N70282 = false
+                    if (not jt(jb((l_row < l_rows)))) then
+                        break
+                    end
+                    jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
+                    if (jexc ~= 0) then
+                        break
+                    end
+                end
+            end
+            if (jexc ~= 0) then
+                break
+            end
+        end
+    end
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra AllBinaryTiledLayer__m_updateCells_3__pAII(this : int64, p_mapTwoDArray : int64, p_fromTileId : int64, p_toTileId : int64) : int64
+    var l_mapTwoDArray : int64 = p_mapTwoDArray
+    var l_fromTileId : int64 = p_fromTileId
+    var l_toTileId : int64 = p_toTileId
+    var l_rows : int64 = jm_getRows_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    var l_columns : int64 = jm_getColumns_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    do
+        var l_col : int64 = 0
+        var jfirst_N70632 : bool = true
+        while true do
+            if (not jfirst_N70632) then
+                l_col = ji((l_col + 1))
+            end
+            jfirst_N70632 = false
+            if (not jt(jb((l_col < l_columns)))) then
+                break
+            end
+            do
+                var l_row : int64 = 0
+                var jfirst_N70640 : bool = true
+                while true do
+                    if (not jfirst_N70640) then
+                        l_row = ji((l_row + 1))
+                    end
+                    jfirst_N70640 = false
+                    if (not jt(jb((l_row < l_rows)))) then
+                        break
+                    end
+                    if jt(jb((l_fromTileId == jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)))) then
+                        jr_aset(jr_aget(l_mapTwoDArray, l_row), l_col, l_toTileId)
+                        if (jexc ~= 0) then
+                            break
+                        end
+                        jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
+                        if (jexc ~= 0) then
+                            break
+                        end
+                    end
+                end
+            end
+            if (jexc ~= 0) then
+                break
+            end
+        end
+    end
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getName_0(this : int64) : int64
+    do return jr_classNameOf(this) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_paint_1__pO(this : int64, p_graphics : int64) : int64
+    var l_graphics : int64 = p_graphics
+    return 0
+end
+terra AllBinaryTiledLayer__m_paintThreed_1__pO(this : int64, p_graphics : int64) : int64
+    var l_graphics : int64 = p_graphics
+    return 0
+end
+terra AllBinaryTiledLayer__m_getX2_0(this : int64) : int64
+    do return ji((AllBinaryTiledLayer__uget_x(this) + jm_getWidth_0(this))) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getY2_0(this : int64) : int64
+    do return ji((AllBinaryTiledLayer__uget_y(this) + jm_getHeight_0(this))) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getZ2_0(this : int64) : int64
+    do return ji((jladd(AllBinaryTiledLayer__uget_z(this), jm_getDepth_0(this)))) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getCellWidth_0(this : int64) : int64
+    do return AllBinaryTiledLayer__uget_cellWidth(this) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getCellHeight_0(this : int64) : int64
+    do return AllBinaryTiledLayer__uget_cellHeight(this) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getCell_2__pII(this : int64, p_col : int64, p_row : int64) : int64
+    var l_col : int64 = p_col
+    var l_row : int64 = p_row
+    do return ((-1)) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getColumns_0(this : int64) : int64
+    do return ((-1)) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getRows_0(this : int64) : int64
+    do return ((-1)) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_setCell_3__pIII(this : int64, p_col : int64, p_row : int64, p_tileIndex : int64) : int64
+    var l_col : int64 = p_col
+    var l_row : int64 = p_row
+    var l_tileIndex : int64 = p_tileIndex
+    return 0
+end
+terra AllBinaryTiledLayer__m_getHalfWidth_0(this : int64) : int64
+    do return AllBinaryTiledLayer__uget_halfWidth(this) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getHalfHeight_0(this : int64) : int64
+    do return AllBinaryTiledLayer__uget_halfHeight(this) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getDataId_0(this : int64) : int64
+    do return AllBinaryTiledLayer__uget_dataId(this) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getHalfCellWidth_0(this : int64) : int64
+    do return AllBinaryTiledLayer__uget_halfCellWidth(this) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getHalfCellHeight_0(this : int64) : int64
+    do return AllBinaryTiledLayer__uget_halfCellHeight(this) end
+    return 0
+end
+terra AllBinaryTiledLayer__m_isOnTileLayer_2__pII(this : int64, p_column : int64, p_row : int64) : int64
+    var l_column : int64 = p_column
+    var l_row : int64 = p_row
+    if jt(jb((jt(jb((jt(jb((jt(jb((jm_getColumns_0(this) > l_column))) and jt(jb((jm_getRows_0(this) > l_row)))))) and jt(jb((l_row >= 0)))))) and jt(jb((l_column >= 0)))))) then
+        return 1
+    else
+        return 0
+    end
+    return 0
+end
+terra AllBinaryTiledLayer__m_getAnimatedTile_1__pI(this : int64, p_animationTileIndex : int64) : int64
+    var l_animationTileIndex : int64 = p_animationTileIndex
+    do return l_animationTileIndex end
+    return 0
+end
+

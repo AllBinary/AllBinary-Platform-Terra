@@ -1,0 +1,157 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.system.hardware.windows
+-- jclass WindowsHardware extends Object implements HardwareInterface
+WindowsHardware__sinit = global(int64, 0)
+terra WindowsHardware__clinit() : int64
+    if (WindowsHardware__sinit ~= 0) then
+        return 0
+    end
+    WindowsHardware__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra WindowsHardware__initFields(this : int64) : int64
+    return 0
+end
+terra WindowsHardware__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    WindowsHardware__initFields(this)
+    return 0
+end
+terra WindowsHardware__new_0() : int64
+    WindowsHardware__clinit()
+    var this : int64 = jnew(jcid_WindowsHardware, jsize_WindowsHardware)
+    WindowsHardware__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra WindowsHardware__m_getMultimedia_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getBridge_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getCpu_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getEthernet_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getFireWire_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getHardDriveController_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getHardDrive_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getMachineAccessControlAddress_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getMonitor_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getUsb_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getVideo_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_getComponent_1__pI(this : int64, p_index : int64) : int64
+    var l_index : int64 = p_index
+    jthrow(RuntimeException__new_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra WindowsHardware__m_toString_0(this : int64) : int64
+    do return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) end
+    return 0
+end
+terra WindowsHardware__m_compareTo_1__pO(this : int64, p_hardwareInterface : int64) : int64
+    var l_hardwareInterface : int64 = p_hardwareInterface
+    do return 1 end
+    return 0
+end
+terra WindowsHardware__m_difference_1__pO(this : int64, p_hardwareInterface : int64) : int64
+    var l_hardwareInterface : int64 = p_hardwareInterface
+    do return jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) end
+    return 0
+end
+

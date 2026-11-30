@@ -1,0 +1,57 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2025 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.media.audio
+-- jclass NullAudioFormat extends Object
+NullAudioFormat__sinit = global(int64, 0)
+NullAudioFormat__sv_NULL_AUDIO_FORMAT = global(int64, 0)
+terra NullAudioFormat__sget_NULL_AUDIO_FORMAT() : int64
+    NullAudioFormat__clinit()
+    return NullAudioFormat__sv_NULL_AUDIO_FORMAT
+end
+terra NullAudioFormat__sset_NULL_AUDIO_FORMAT(v : int64) : int64
+    NullAudioFormat__clinit()
+    NullAudioFormat__sv_NULL_AUDIO_FORMAT = v
+    return v
+end
+terra NullAudioFormat__clinit() : int64
+    if (NullAudioFormat__sinit ~= 0) then
+        return 0
+    end
+    NullAudioFormat__sinit = 1
+    Object__clinit()
+    NullAudioFormat__sv_NULL_AUDIO_FORMAT = AudioFormat__new_7(jgetf_PCM_UNSIGNED(AudioFormat__sget_Encoding()), jd(0.0), 0, 0, 0, jd(0.0), 0)
+    return 0
+end
+terra NullAudioFormat__initFields(this : int64) : int64
+    return 0
+end
+terra NullAudioFormat__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return NullAudioFormat__initFields(this)
+end
+terra NullAudioFormat__new_0() : int64
+    NullAudioFormat__clinit()
+    var this : int64 = jnew(jcid_NullAudioFormat, jsize_NullAudioFormat)
+    NullAudioFormat__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+

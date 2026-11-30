@@ -1,0 +1,58 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.media.graphics.geography.map.racetrack
+-- jclass RaceTrackGeographicMapCellType extends GeographicMapCellType
+-- jfield RaceTrackGeographicMapCellType name travelCost
+RaceTrackGeographicMapCellType__sinit = global(int64, 0)
+terra RaceTrackGeographicMapCellType__clinit() : int64
+    if (RaceTrackGeographicMapCellType__sinit ~= 0) then
+        return 0
+    end
+    RaceTrackGeographicMapCellType__sinit = 1
+    GeographicMapCellType__clinit()
+    return 0
+end
+terra RaceTrackGeographicMapCellType__initFields(this : int64) : int64
+    return 0
+end
+terra RaceTrackGeographicMapCellType__init_4(this : int64, p_name : int64, p_type : int64, p_travelCost : int64, p_reset : int64) : int64
+    var l_name : int64 = p_name
+    var l_type : int64 = p_type
+    var l_travelCost : int64 = p_travelCost
+    var l_reset : int64 = p_reset
+    GeographicMapCellType__init_2(this, l_type, l_reset)
+    if (jexc ~= 0) then
+        return 0
+    end
+    RaceTrackGeographicMapCellType__initFields(this)
+    RaceTrackGeographicMapCellType__uset_name(this, l_name)
+    RaceTrackGeographicMapCellType__uset_travelCost(this, l_travelCost)
+    return 0
+end
+terra RaceTrackGeographicMapCellType__new_4(p_name : int64, p_type : int64, p_travelCost : int64, p_reset : int64) : int64
+    RaceTrackGeographicMapCellType__clinit()
+    var this : int64 = jnew(jcid_RaceTrackGeographicMapCellType, jsize_RaceTrackGeographicMapCellType)
+    RaceTrackGeographicMapCellType__init_4(this, p_name, p_type, p_travelCost, p_reset)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra RaceTrackGeographicMapCellType__m_getTravelCost_0(this : int64) : int64
+    do return RaceTrackGeographicMapCellType__uget_travelCost(this) end
+    return 0
+end
+

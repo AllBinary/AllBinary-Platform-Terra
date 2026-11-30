@@ -1,0 +1,57 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- *
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- *
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- *
+-- * Created By: Travis Berthelot
+-- * 
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.ag.layer.hud.basic
+-- jclass NextUnremoveableProcessor extends Processor
+-- jfield NextUnremoveableProcessor updateMeasurementProcessor
+NextUnremoveableProcessor__sinit = global(int64, 0)
+terra NextUnremoveableProcessor__clinit() : int64
+    if (NextUnremoveableProcessor__sinit ~= 0) then
+        return 0
+    end
+    NextUnremoveableProcessor__sinit = 1
+    Processor__clinit()
+    return 0
+end
+terra NextUnremoveableProcessor__initFields(this : int64) : int64
+    return 0
+end
+terra NextUnremoveableProcessor__init_1(this : int64, p_updateMeasurementProcessor : int64) : int64
+    var l_updateMeasurementProcessor : int64 = p_updateMeasurementProcessor
+    Processor__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    NextUnremoveableProcessor__initFields(this)
+    NextUnremoveableProcessor__uset_updateMeasurementProcessor(this, l_updateMeasurementProcessor)
+    return 0
+end
+terra NextUnremoveableProcessor__new_1(p_updateMeasurementProcessor : int64) : int64
+    NextUnremoveableProcessor__clinit()
+    var this : int64 = jnew(jcid_NextUnremoveableProcessor, jsize_NextUnremoveableProcessor)
+    NextUnremoveableProcessor__init_1(this, p_updateMeasurementProcessor)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra NextUnremoveableProcessor__m_process_0(this : int64) : int64
+    jm_setNextUnremoveableProcess_0(NextUnremoveableProcessor__uget_updateMeasurementProcessor(this))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+

@@ -1,0 +1,84 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.input.motion.button
+-- jclass TouchScreenFactory extends Object
+-- jfield TouchScreenFactory multiTouch touch touchScreenType
+TouchScreenFactory__sinit = global(int64, 0)
+TouchScreenFactory__sv_SINGLETON = global(int64, 0)
+terra TouchScreenFactory__sget_SINGLETON() : int64
+    TouchScreenFactory__clinit()
+    return TouchScreenFactory__sv_SINGLETON
+end
+terra TouchScreenFactory__sset_SINGLETON(v : int64) : int64
+    TouchScreenFactory__clinit()
+    TouchScreenFactory__sv_SINGLETON = v
+    return v
+end
+terra TouchScreenFactory__clinit() : int64
+    if (TouchScreenFactory__sinit ~= 0) then
+        return 0
+    end
+    TouchScreenFactory__sinit = 1
+    Object__clinit()
+    TouchScreenFactory__sv_SINGLETON = TouchScreenFactory__new_0()
+    return 0
+end
+terra TouchScreenFactory__initFields(this : int64) : int64
+    TouchScreenFactory__uset_touchScreenType(this, jgetf_NOTOUCH(TouchScreenTypesFactory__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra TouchScreenFactory__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    TouchScreenFactory__initFields(this)
+    return 0
+end
+terra TouchScreenFactory__new_0() : int64
+    TouchScreenFactory__clinit()
+    var this : int64 = jnew(jcid_TouchScreenFactory, jsize_TouchScreenFactory)
+    TouchScreenFactory__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra TouchScreenFactory__s_getInstance_0() : int64
+    TouchScreenFactory__clinit()
+    do return TouchScreenFactory__sget_SINGLETON() end
+    return 0
+end
+terra TouchScreenFactory__m_isMultiTouch_0(this : int64) : int64
+    do return TouchScreenFactory__uget_multiTouch(this) end
+    return 0
+end
+terra TouchScreenFactory__m_setTouch_1__pZ(this : int64, p_touch : int64) : int64
+    var l_touch : int64 = p_touch
+    return 0
+end
+terra TouchScreenFactory__m_isTouch_0(this : int64) : int64
+    do return TouchScreenFactory__uget_touch(this) end
+    return 0
+end
+terra TouchScreenFactory__m_getTouchScreenType_0(this : int64) : int64
+    do return TouchScreenFactory__uget_touchScreenType(this) end
+    return 0
+end
+

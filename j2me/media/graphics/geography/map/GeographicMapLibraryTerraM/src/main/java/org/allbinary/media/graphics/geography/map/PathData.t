@@ -1,0 +1,67 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.media.graphics.geography.map
+-- jclass PathData extends Object
+-- jfield PathData OFFSET
+PathData__sinit = global(int64, 0)
+PathData__sv_instance = global(int64, 0)
+terra PathData__sget_instance() : int64
+    PathData__clinit()
+    return PathData__sv_instance
+end
+terra PathData__sset_instance(v : int64) : int64
+    PathData__clinit()
+    PathData__sv_instance = v
+    return v
+end
+terra PathData__clinit() : int64
+    if (PathData__sinit ~= 0) then
+        return 0
+    end
+    PathData__sinit = 1
+    Object__clinit()
+    PathData__sv_instance = PathData__new_0()
+    return 0
+end
+terra PathData__initFields(this : int64) : int64
+    PathData__uset_OFFSET(this, 400)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra PathData__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return PathData__initFields(this)
+end
+terra PathData__new_0() : int64
+    PathData__clinit()
+    var this : int64 = jnew(jcid_PathData, jsize_PathData)
+    PathData__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra PathData__s_getInstance_0() : int64
+    PathData__clinit()
+    do return PathData__sget_instance() end
+    return 0
+end
+

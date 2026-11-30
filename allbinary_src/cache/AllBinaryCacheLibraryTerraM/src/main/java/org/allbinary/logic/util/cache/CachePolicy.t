@@ -1,0 +1,82 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.util.cache
+-- jclass CachePolicy extends Object
+-- jfield CachePolicy name maxTime maxSize
+CachePolicy__sinit = global(int64, 0)
+terra CachePolicy__clinit() : int64
+    if (CachePolicy__sinit ~= 0) then
+        return 0
+    end
+    CachePolicy__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra CachePolicy__initFields(this : int64) : int64
+    return 0
+end
+terra CachePolicy__init_3(this : int64, p_name : int64, p_maxTime : int64, p_maxSize : int64) : int64
+    var l_name : int64 = p_name
+    var l_maxTime : int64 = p_maxTime
+    var l_maxSize : int64 = p_maxSize
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    CachePolicy__initFields(this)
+    CachePolicy__uset_name(this, l_name)
+    jm_setMaxTime_1__hL(this, l_maxTime)
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_setMaxSize_1__hL(this, l_maxSize)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra CachePolicy__new_3(p_name : int64, p_maxTime : int64, p_maxSize : int64) : int64
+    CachePolicy__clinit()
+    var this : int64 = jnew(jcid_CachePolicy, jsize_CachePolicy)
+    CachePolicy__init_3(this, p_name, p_maxTime, p_maxSize)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra CachePolicy__m_getMaxTime_0(this : int64) : int64
+    do return CachePolicy__uget_maxTime(this) end
+    return 0
+end
+terra CachePolicy__m_setMaxTime_1__pL(this : int64, p_maxTime : int64) : int64
+    var l_maxTime : int64 = p_maxTime
+    CachePolicy__uset_maxTime(this, l_maxTime)
+    return 0
+end
+terra CachePolicy__m_getMaxSize_0(this : int64) : int64
+    do return CachePolicy__uget_maxSize(this) end
+    return 0
+end
+terra CachePolicy__m_setMaxSize_1__pL(this : int64, p_maxSize : int64) : int64
+    var l_maxSize : int64 = p_maxSize
+    CachePolicy__uset_maxSize(this, l_maxSize)
+    return 0
+end
+terra CachePolicy__m_getName_0(this : int64) : int64
+    do return CachePolicy__uget_name(this) end
+    return 0
+end
+

@@ -1,0 +1,109 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2006 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.rts.technology
+-- jclass ReloadTechnology extends Object implements RTSInterface
+-- jfield ReloadTechnology level maxLevel
+ReloadTechnology__sinit = global(int64, 0)
+terra ReloadTechnology__clinit() : int64
+    if (ReloadTechnology__sinit ~= 0) then
+        return 0
+    end
+    ReloadTechnology__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra ReloadTechnology__initFields(this : int64) : int64
+    return 0
+end
+terra ReloadTechnology__init_1(this : int64, p_maxLevel : int64) : int64
+    var l_maxLevel : int64 = p_maxLevel
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    ReloadTechnology__initFields(this)
+    ReloadTechnology__uset_maxLevel(this, l_maxLevel)
+    return 0
+end
+terra ReloadTechnology__new_1(p_maxLevel : int64) : int64
+    ReloadTechnology__clinit()
+    var this : int64 = jnew(jcid_ReloadTechnology, jsize_ReloadTechnology)
+    ReloadTechnology__init_1(this, p_maxLevel)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra ReloadTechnology__m_isCompleted_0(this : int64) : int64
+    do return 0 end
+    return 0
+end
+terra ReloadTechnology__m_getPercentComplete_0(this : int64) : int64
+    do return 0 end
+    return 0
+end
+terra ReloadTechnology__m_getLevel_0(this : int64) : int64
+    do return ReloadTechnology__uget_level(this) end
+    return 0
+end
+terra ReloadTechnology__m_getMaxLevel_0(this : int64) : int64
+    do return ReloadTechnology__uget_maxLevel(this) end
+    return 0
+end
+terra ReloadTechnology__m_getCost_0(this : int64) : int64
+    do return 0 end
+    return 0
+end
+terra ReloadTechnology__m_downgrade_0(this : int64) : int64
+    return 0
+end
+terra ReloadTechnology__m_getDowngradeCost_0(this : int64) : int64
+    do return 0 end
+    return 0
+end
+terra ReloadTechnology__m_isDowngradeable_0(this : int64) : int64
+    do return 0 end
+    return 0
+end
+terra ReloadTechnology__m_getUpgradeCost_0(this : int64) : int64
+    do return ji(((ji((jm_getLevel_0(this) * jm_getLevel_0(this)))) * 1000)) end
+    return 0
+end
+terra ReloadTechnology__m_isUpgradeable_0(this : int64) : int64
+    if jt(jb((jm_getLevel_0(this) < jm_getMaxLevel_0(this)))) then
+        return 1
+    else
+        return 0
+    end
+    return 0
+end
+terra ReloadTechnology__m_upgrade_0(this : int64) : int64
+    ReloadTechnology__uset_level(this, ji((ReloadTechnology__uget_level(this) + 1)))
+    var l_unitTechnologySingletonFactory : int64 = UnitTechnologySingletonFactory__s_getInstance_0()
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_setReload_1__hI(l_unitTechnologySingletonFactory, ji((jm_getReload_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 10))))))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra ReloadTechnology__m_isSelfUpgradeable_0(this : int64) : int64
+    do return 0 end
+    return 0
+end
+

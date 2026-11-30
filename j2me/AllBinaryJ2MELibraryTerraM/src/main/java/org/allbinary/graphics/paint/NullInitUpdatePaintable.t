@@ -1,0 +1,63 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.graphics.paint
+-- jclass NullInitUpdatePaintable extends InitUpdatePaintable
+NullInitUpdatePaintable__sinit = global(int64, 0)
+NullInitUpdatePaintable__sv_SINGLETON = global(int64, 0)
+terra NullInitUpdatePaintable__sget_SINGLETON() : int64
+    NullInitUpdatePaintable__clinit()
+    return NullInitUpdatePaintable__sv_SINGLETON
+end
+terra NullInitUpdatePaintable__sset_SINGLETON(v : int64) : int64
+    NullInitUpdatePaintable__clinit()
+    NullInitUpdatePaintable__sv_SINGLETON = v
+    return v
+end
+terra NullInitUpdatePaintable__clinit() : int64
+    if (NullInitUpdatePaintable__sinit ~= 0) then
+        return 0
+    end
+    NullInitUpdatePaintable__sinit = 1
+    InitUpdatePaintable__clinit()
+    NullInitUpdatePaintable__sv_SINGLETON = NullInitUpdatePaintable__new_0()
+    return 0
+end
+terra NullInitUpdatePaintable__initFields(this : int64) : int64
+    return 0
+end
+terra NullInitUpdatePaintable__init_0(this : int64) : int64
+    InitUpdatePaintable__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    NullInitUpdatePaintable__initFields(this)
+    return 0
+end
+terra NullInitUpdatePaintable__new_0() : int64
+    NullInitUpdatePaintable__clinit()
+    var this : int64 = jnew(jcid_NullInitUpdatePaintable, jsize_NullInitUpdatePaintable)
+    NullInitUpdatePaintable__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra NullInitUpdatePaintable__s_getInstance_0() : int64
+    NullInitUpdatePaintable__clinit()
+    do return NullInitUpdatePaintable__sget_SINGLETON() end
+    return 0
+end
+

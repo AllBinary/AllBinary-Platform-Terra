@@ -1,0 +1,46 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2026 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.util
+-- jclass ABHashMap extends HashMap
+ABHashMap__sinit = global(int64, 0)
+terra ABHashMap__clinit() : int64
+    if (ABHashMap__sinit ~= 0) then
+        return 0
+    end
+    ABHashMap__sinit = 1
+    HashMap__clinit()
+    return 0
+end
+terra ABHashMap__initFields(this : int64) : int64
+    return 0
+end
+terra ABHashMap__init_0(this : int64) : int64
+    HashMap__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return ABHashMap__initFields(this)
+end
+terra ABHashMap__new_0() : int64
+    ABHashMap__clinit()
+    var this : int64 = jnew(jcid_ABHashMap, jsize_ABHashMap)
+    ABHashMap__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+

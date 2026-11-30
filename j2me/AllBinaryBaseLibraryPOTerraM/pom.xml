@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMTerra</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMTerra</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryTerraM</module>
+        <module>../TempBaseJavaLibraryTerraM</module>
+        
+        <module>../../allbinary_src/LogTerraM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcTerraM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryTerraM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryTerraM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryTerraM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryTerraM</module>
+
+        <module>../ExceptionHTMLJavaLibraryTerraM</module>
+        <module>../J2MEExceptionLibraryTerraM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryTerraM</module>
+        <module>../J2MEUtilJavaLibraryTerraM</module>
+        <module>../J2MEColorJavaLibraryTerraM</module>
+        <module>../EventJ2MELibraryTerraM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryTerraM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryTerraM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryTerraM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryTerraM</module>-->
+        <module>../logging/LoggingNoneTerraM</module>
+        <module>../logging/LoggingJ2MEAllTerraM</module>
+        <module>../logging/LoggingJ2MEExceptionTerraM</module>
+        <!--<module>../logging/LoggingAndroidAllTerraM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionTerraM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryTerraM</module>
+        
+        <module>../lib/BaseMathLibraryTerraM</module>
+        <module>../lib/BasicMathLibraryTerraM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryTerraM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryTerraM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryTerraM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryTerraM</module>
+        <module>../time/TimeJavaLibraryTerraM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryTerraM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryTerraM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryTerraM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryTerraM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryTerraM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOTerraM</module>
+
+        <module>../lib/TrigBaseLibraryTerraM</module>
+
+    </modules>
+
+</project>
+

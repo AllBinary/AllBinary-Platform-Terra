@@ -1,0 +1,107 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.paint
+-- jclass BasicGameDemoPaintable extends StatePaintable
+-- jfield BasicGameDemoPaintable mainDemoStatePaintable ownershipPaintable helpPaintableInterface currentStatePaintable
+BasicGameDemoPaintable__sinit = global(int64, 0)
+terra BasicGameDemoPaintable__clinit() : int64
+    if (BasicGameDemoPaintable__sinit ~= 0) then
+        return 0
+    end
+    BasicGameDemoPaintable__sinit = 1
+    StatePaintable__clinit()
+    return 0
+end
+terra BasicGameDemoPaintable__initFields(this : int64) : int64
+    BasicGameDemoPaintable__uset_currentStatePaintable(this, NullPaintable__s_getInstance_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra BasicGameDemoPaintable__init_3(this : int64, p_mainDemoStatePaintable : int64, p_ownershipPaintable : int64, p_helpPaintableInterface : int64) : int64
+    var l_mainDemoStatePaintable : int64 = p_mainDemoStatePaintable
+    var l_ownershipPaintable : int64 = p_ownershipPaintable
+    var l_helpPaintableInterface : int64 = p_helpPaintableInterface
+    StatePaintable__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    BasicGameDemoPaintable__initFields(this)
+    BasicGameDemoPaintable__uset_mainDemoStatePaintable(this, l_mainDemoStatePaintable)
+    jm_setCurrentStatePaintable_1__hU(this, NullPaintable__s_getInstance_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    BasicGameDemoPaintable__uset_ownershipPaintable(this, l_ownershipPaintable)
+    BasicGameDemoPaintable__uset_helpPaintableInterface(this, l_helpPaintableInterface)
+    return 0
+end
+terra BasicGameDemoPaintable__new_3(p_mainDemoStatePaintable : int64, p_ownershipPaintable : int64, p_helpPaintableInterface : int64) : int64
+    BasicGameDemoPaintable__clinit()
+    var this : int64 = jnew(jcid_BasicGameDemoPaintable, jsize_BasicGameDemoPaintable)
+    BasicGameDemoPaintable__init_3(this, p_mainDemoStatePaintable, p_ownershipPaintable, p_helpPaintableInterface)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra BasicGameDemoPaintable__m_setState_1__pI(this : int64, p_state : int64) : int64
+    var l_state : int64 = p_state
+    if jt(jb((l_state == 0))) then
+        jm_setCurrentStatePaintable_1__hO(this, jm_getMainDemoStatePaintable_0(this))
+        if (jexc ~= 0) then
+            return 0
+        end
+    elseif jt(jb((l_state == 1))) then
+        jm_setCurrentStatePaintable_1__hO(this, BasicGameDemoPaintable__uget_helpPaintableInterface(this))
+        if (jexc ~= 0) then
+            return 0
+        end
+    else
+        jm_setCurrentStatePaintable_1__hO(this, BasicGameDemoPaintable__uget_ownershipPaintable(this))
+        if (jexc ~= 0) then
+            return 0
+        end
+    end
+    return 0
+end
+terra BasicGameDemoPaintable__m_paint_1__pO(this : int64, p_graphics : int64) : int64
+    var l_graphics : int64 = p_graphics
+    jm_paint_1__hO(jm_getCurrentStatePaintable_0(this), l_graphics)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra BasicGameDemoPaintable__m_getHelpPaintableInterface_0(this : int64) : int64
+    do return BasicGameDemoPaintable__uget_helpPaintableInterface(this) end
+    return 0
+end
+terra BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO(this : int64, p_currentStatePaintable : int64) : int64
+    var l_currentStatePaintable : int64 = p_currentStatePaintable
+    BasicGameDemoPaintable__uset_currentStatePaintable(this, l_currentStatePaintable)
+    return 0
+end
+terra BasicGameDemoPaintable__m_getCurrentStatePaintable_0(this : int64) : int64
+    do return BasicGameDemoPaintable__uget_currentStatePaintable(this) end
+    return 0
+end
+terra BasicGameDemoPaintable__m_getMainDemoStatePaintable_0(this : int64) : int64
+    do return BasicGameDemoPaintable__uget_mainDemoStatePaintable(this) end
+    return 0
+end
+

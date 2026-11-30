@@ -1,0 +1,150 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.logic.system.security.crypt.jcehelper
+-- jclass BasicCrypt extends Object implements CryptInterface
+-- jfield BasicCrypt byteUtil key
+BasicCrypt__sinit = global(int64, 0)
+terra BasicCrypt__clinit() : int64
+    if (BasicCrypt__sinit ~= 0) then
+        return 0
+    end
+    BasicCrypt__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra BasicCrypt__initFields(this : int64) : int64
+    BasicCrypt__uset_byteUtil(this, ByteUtil__s_getInstance_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra BasicCrypt__init_1(this : int64, p_keyAsString : int64) : int64
+    var l_keyAsString : int64 = p_keyAsString
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    BasicCrypt__initFields(this)
+    var l_key : int64 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+    if (jexc ~= 0) then
+        return 0
+    end
+    while true do
+        l_key = jm_getByteArray_1__hS(TsUtil__s_getInstance_0(), l_keyAsString)
+        if (jexc ~= 0) then
+            break
+        end
+        break
+    end
+    if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+        var l_e : int64 = jexc
+        jexc = 0
+        var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
+        if (jexc ~= 0) then
+            return 0
+        end
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str("AbCrypt(alg,key)"), l_e)
+        if (jexc ~= 0) then
+            return 0
+        end
+    end
+    if (jexc ~= 0) then
+        return 0
+    end
+    BasicCrypt__uset_key(this, l_key)
+    return 0
+end
+terra BasicCrypt__new_1(p_keyAsString : int64) : int64
+    BasicCrypt__clinit()
+    var this : int64 = jnew(jcid_BasicCrypt, jsize_BasicCrypt)
+    BasicCrypt__init_1(this, p_keyAsString)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra BasicCrypt__m_encrypt_1__pA(this : int64, p_array : int64) : int64
+    var l_array : int64 = p_array
+    while true do
+        do return jm_mutilate_1__hA(this, l_array) end
+        break
+    end
+    if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+        var l_e : int64 = jexc
+        jexc = 0
+        PreLogUtil__s_putOE_4__hSOSU(jr_str("Encrypt Failed"), this, jr_str("encrypt"), l_e)
+        if (jexc ~= 0) then
+            return 0
+        end
+        return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+    end
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra BasicCrypt__m_decrypt_1__pA(this : int64, p_array : int64) : int64
+    var l_array : int64 = p_array
+    while true do
+        do return jm_mutilate_1__hA(this, l_array) end
+        break
+    end
+    if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+        var l_e : int64 = jexc
+        jexc = 0
+        PreLogUtil__s_putOE_4__hSOSU(jr_str("decrypt Failed"), this, jr_str("decrypt"), l_e)
+        if (jexc ~= 0) then
+            return 0
+        end
+        return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+    end
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra BasicCrypt__m_mutilate_1__pA(this : int64, p_array : int64) : int64
+    var l_array : int64 = p_array
+    var l_value : int64 = 0
+    do
+        var l_index : int64 = 0
+        var jfirst_N67760 : bool = true
+        while true do
+            if (not jfirst_N67760) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N67760 = false
+            if (not jt(jb((l_index < jr_alen(BasicCrypt__uget_key(this)))))) then
+                break
+            end
+            l_value = jr_aget(BasicCrypt__uget_key(this), l_index)
+            if (jexc ~= 0) then
+                break
+            end
+            l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value)
+            if (jexc ~= 0) then
+                break
+            end
+        end
+    end
+    if (jexc ~= 0) then
+        return 0
+    end
+    do return l_array end
+    return 0
+end
+

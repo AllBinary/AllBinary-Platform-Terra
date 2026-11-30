@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPTerra</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPTerra</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryTerraP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryTerraM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryTerraM</module>        
+
+        <module>../data/DataTableInterfacesTerraM</module>
+        
+        <module>../QueueJavaLibraryTerraM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryTerraM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryTerraM</module>
+
+        <module>../JavaUtilLibraryTerraM</module>
+        <module>../NullInitInfoJavaLibraryTerraM</module>        
+        <module>../InitInfoJavaLibraryTerraM</module>
+        <module>../PreLoaderHttpJavaLibraryTerraM</module>
+        
+        <module>../TagsBaseJavaLibraryTerraM</module>
+        <module>../CustomLoaderJavaLibraryTerraM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryTerraM</module>
+        <module>../logic/data/file/FileJavaLibraryTerraM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryTerraM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryTerraM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryTerraM</module>
+
+        <module>../VisualStyleJavaLibraryTerraM</module>
+
+        <module>../ConfigurationJavaLibraryTerraM</module>
+
+        <module>../VisualTransformBaseJavaLibraryTerraM</module>
+
+        <module>../CategoryBaseJavaLibraryTerraM</module>
+        <module>../CategoryJavaLibraryTerraM</module>
+
+        <module>../UserJavaLibraryTerraM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryTerraM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryTerraM</module>
+        <module>../PaymentGatewayJavaLibraryTerraM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryTerraM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryTerraM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryTerraM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryTerraM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryTerraM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryTerraM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryTerraM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryTerraM</module>
+        <module>../data/EntityVisualTransformJavaLibraryTerraM</module>
+        <module>../data/EntityUserJavaLibraryTerraM</module>
+        <module>../data/EntityWorkflowJavaLibraryTerraM</module>
+
+        <module>../SMTPConfigurationJavaLibraryTerraM</module>
+        <module>../SMTPBaseJavaLibraryTerraM</module>
+
+        <module>../VisualTransformJavaLibraryTerraM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryTerraM</module>
+        <module>../GatewayJavaLibraryTerraM</module>
+        
+        <module>../WorkflowBaseJavaLibraryTerraM</module>
+        <module>../WorkflowJavaLibraryTerraM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryTerraM</module>
+        <module>../BlisketPreVOJavaLibraryTerraM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryTerraM</module>
+
+        <module>../UserCommerceJavaLibraryTerraM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryTerraM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryTerraM</module>
+        <module>../BlisketBaseJavaLibraryTerraM</module>
+
+        <module>../logging/LoggingGAEAllTerraM</module>
+        <module>../BlisketJavaLibraryTerraM</module>
+        
+    </modules>
+
+</project>
+

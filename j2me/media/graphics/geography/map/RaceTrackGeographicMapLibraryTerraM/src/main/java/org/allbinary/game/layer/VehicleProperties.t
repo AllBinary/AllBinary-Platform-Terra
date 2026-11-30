@@ -1,0 +1,65 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.layer
+-- jclass VehicleProperties extends Object
+-- jfield VehicleProperties velocityProperties vehicleFrictionProperties
+VehicleProperties__sinit = global(int64, 0)
+terra VehicleProperties__clinit() : int64
+    if (VehicleProperties__sinit ~= 0) then
+        return 0
+    end
+    VehicleProperties__sinit = 1
+    Object__clinit()
+    return 0
+end
+terra VehicleProperties__initFields(this : int64) : int64
+    return 0
+end
+terra VehicleProperties__init_2(this : int64, p_velocityProperties : int64, p_vehicleFrictionProperties : int64) : int64
+    var l_velocityProperties : int64 = p_velocityProperties
+    var l_vehicleFrictionProperties : int64 = p_vehicleFrictionProperties
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    VehicleProperties__initFields(this)
+    VehicleProperties__uset_velocityProperties(this, l_velocityProperties)
+    VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties)
+    return 0
+end
+terra VehicleProperties__new_2(p_velocityProperties : int64, p_vehicleFrictionProperties : int64) : int64
+    VehicleProperties__clinit()
+    var this : int64 = jnew(jcid_VehicleProperties, jsize_VehicleProperties)
+    VehicleProperties__init_2(this, p_velocityProperties, p_vehicleFrictionProperties)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra VehicleProperties__m_getVehicleFrictionProperties_0(this : int64) : int64
+    do return VehicleProperties__uget_vehicleFrictionProperties(this) end
+    return 0
+end
+terra VehicleProperties__m_setVehicleFrictionProperties_1__pO(this : int64, p_vehicleFrictionProperties : int64) : int64
+    var l_vehicleFrictionProperties : int64 = p_vehicleFrictionProperties
+    VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties)
+    return 0
+end
+terra VehicleProperties__m_getVelocityProperties_0(this : int64) : int64
+    do return VehicleProperties__uget_velocityProperties(this) end
+    return 0
+end
+

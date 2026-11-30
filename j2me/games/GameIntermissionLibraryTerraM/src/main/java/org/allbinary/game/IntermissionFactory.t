@@ -1,0 +1,79 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game
+-- jclass IntermissionFactory extends Object
+-- jfield IntermissionFactory START_LEVEL_INTERMISSION_GAME_STATE WAIT_LEVEL_INTERMISSION_GAME_STATE SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE
+IntermissionFactory__sinit = global(int64, 0)
+IntermissionFactory__sv_instance = global(int64, 0)
+terra IntermissionFactory__sget_instance() : int64
+    IntermissionFactory__clinit()
+    return IntermissionFactory__sv_instance
+end
+terra IntermissionFactory__sset_instance(v : int64) : int64
+    IntermissionFactory__clinit()
+    IntermissionFactory__sv_instance = v
+    return v
+end
+terra IntermissionFactory__clinit() : int64
+    if (IntermissionFactory__sinit ~= 0) then
+        return 0
+    end
+    IntermissionFactory__sinit = 1
+    Object__clinit()
+    IntermissionFactory__sv_instance = IntermissionFactory__new_0()
+    return 0
+end
+terra IntermissionFactory__initFields(this : int64) : int64
+    IntermissionFactory__uset_START_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("START_LEVEL_INTERMISSION_GAME_STATE")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    IntermissionFactory__uset_WAIT_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("WAIT_LEVEL_INTERMISSION_GAME_STATE")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    IntermissionFactory__uset_SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    IntermissionFactory__uset_SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str("SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE")))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra IntermissionFactory__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return IntermissionFactory__initFields(this)
+end
+terra IntermissionFactory__new_0() : int64
+    IntermissionFactory__clinit()
+    var this : int64 = jnew(jcid_IntermissionFactory, jsize_IntermissionFactory)
+    IntermissionFactory__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra IntermissionFactory__s_getInstance_0() : int64
+    IntermissionFactory__clinit()
+    do return IntermissionFactory__sget_instance() end
+    return 0
+end
+

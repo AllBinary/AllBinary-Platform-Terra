@@ -1,0 +1,108 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.media.graphics.geography.map
+-- jclass GeographicMapCellHistoryProgress extends GeographicMapCellHistoryProgressBase
+-- jfield GeographicMapCellHistoryProgress totalVisitedArray geographicMapCellHistoryArray
+GeographicMapCellHistoryProgress__sinit = global(int64, 0)
+terra GeographicMapCellHistoryProgress__clinit() : int64
+    if (GeographicMapCellHistoryProgress__sinit ~= 0) then
+        return 0
+    end
+    GeographicMapCellHistoryProgress__sinit = 1
+    GeographicMapCellHistoryProgressBase__clinit()
+    return 0
+end
+terra GeographicMapCellHistoryProgress__initFields(this : int64) : int64
+    GeographicMapCellHistoryProgress__uset_totalVisitedArray(this, jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()))
+    if (jexc ~= 0) then
+        return 0
+    end
+    GeographicMapCellHistoryProgress__uset_geographicMapCellHistoryArray(this, GeographicMapCellHistory__sget_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY())
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra GeographicMapCellHistoryProgress__init_1(this : int64, p_geographicMapCellHistoryArray : int64) : int64
+    var l_geographicMapCellHistoryArray : int64 = p_geographicMapCellHistoryArray
+    GeographicMapCellHistoryProgressBase__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    GeographicMapCellHistoryProgress__initFields(this)
+    GeographicMapCellHistoryProgress__uset_geographicMapCellHistoryArray(this, l_geographicMapCellHistoryArray)
+    jm_init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra GeographicMapCellHistoryProgress__new_1(p_geographicMapCellHistoryArray : int64) : int64
+    GeographicMapCellHistoryProgress__clinit()
+    var this : int64 = jnew(jcid_GeographicMapCellHistoryProgress, jsize_GeographicMapCellHistoryProgress)
+    GeographicMapCellHistoryProgress__init_1(this, p_geographicMapCellHistoryArray)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra GeographicMapCellHistoryProgress__m_init_0(this : int64) : int64
+    GeographicMapCellHistoryProgress__uset_totalVisitedArray(this, jr_newArray(jr_alen(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this))))
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra GeographicMapCellHistoryProgress__m_isAnyProgress_0(this : int64) : int64
+    var l_isProgressing : int64 = 0
+    var l_size : int64 = jr_alen(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this))
+    var l_currentTotalVisited : int64 = 0
+    var l_totalVisited : int64 = 0
+    do
+        var l_index : int64 = 0
+        var jfirst_N67496 : bool = true
+        while true do
+            if (not jfirst_N67496) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N67496 = false
+            if (not jt(jb((l_index < l_size)))) then
+                break
+            end
+            l_totalVisited = jm_getTotalVisited_0(jr_aget(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this), l_index))
+            if (jexc ~= 0) then
+                break
+            end
+            l_currentTotalVisited = jr_aget(GeographicMapCellHistoryProgress__uget_totalVisitedArray(this), l_index)
+            if (jexc ~= 0) then
+                break
+            end
+            if jt(jb((l_currentTotalVisited < l_totalVisited))) then
+                l_isProgressing = 1
+                jr_aset(GeographicMapCellHistoryProgress__uget_totalVisitedArray(this), l_index, l_totalVisited)
+                if (jexc ~= 0) then
+                    break
+                end
+            end
+        end
+    end
+    if (jexc ~= 0) then
+        return 0
+    end
+    do return l_isProgressing end
+    return 0
+end
+

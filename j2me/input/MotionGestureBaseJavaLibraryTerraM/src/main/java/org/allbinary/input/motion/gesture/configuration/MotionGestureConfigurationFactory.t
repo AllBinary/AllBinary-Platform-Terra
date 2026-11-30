@@ -1,0 +1,63 @@
+--
+-- *
+-- * AllBinary Open License Version 1
+-- * Copyright (c) 2011 AllBinary
+-- * 
+-- * By agreeing to this license you and any business entity you represent are
+-- * legally bound to the AllBinary Open License Version 1 legal agreement.
+-- * 
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+-- * 
+-- * Created By: Travis Berthelot
+-- *  
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.input.motion.gesture.configuration
+-- jclass MotionGestureConfigurationFactory extends Object
+MotionGestureConfigurationFactory__sinit = global(int64, 0)
+MotionGestureConfigurationFactory__sv_config = global(int64, 0)
+terra MotionGestureConfigurationFactory__sget_config() : int64
+    MotionGestureConfigurationFactory__clinit()
+    return MotionGestureConfigurationFactory__sv_config
+end
+terra MotionGestureConfigurationFactory__sset_config(v : int64) : int64
+    MotionGestureConfigurationFactory__clinit()
+    MotionGestureConfigurationFactory__sv_config = v
+    return v
+end
+terra MotionGestureConfigurationFactory__clinit() : int64
+    if (MotionGestureConfigurationFactory__sinit ~= 0) then
+        return 0
+    end
+    MotionGestureConfigurationFactory__sinit = 1
+    Object__clinit()
+    MotionGestureConfigurationFactory__sv_config = MotionGestureConfiguration__new_0()
+    return 0
+end
+terra MotionGestureConfigurationFactory__initFields(this : int64) : int64
+    return 0
+end
+terra MotionGestureConfigurationFactory__init_0(this : int64) : int64
+    Object__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    MotionGestureConfigurationFactory__initFields(this)
+    return 0
+end
+terra MotionGestureConfigurationFactory__new_0() : int64
+    MotionGestureConfigurationFactory__clinit()
+    var this : int64 = jnew(jcid_MotionGestureConfigurationFactory, jsize_MotionGestureConfigurationFactory)
+    MotionGestureConfigurationFactory__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra MotionGestureConfigurationFactory__s_getInstance_0() : int64
+    MotionGestureConfigurationFactory__clinit()
+    do return MotionGestureConfigurationFactory__sget_config() end
+    return 0
+end
+

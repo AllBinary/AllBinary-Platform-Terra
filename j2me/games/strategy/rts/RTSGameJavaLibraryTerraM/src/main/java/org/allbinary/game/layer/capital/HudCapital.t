@@ -1,0 +1,78 @@
+--
+-- * 
+-- * AllBinary Open License Version 1 
+-- * Copyright (c) 2002 AllBinary 
+-- *  
+-- * By agreeing to this license you and any business entity you represent are 
+-- * legally bound to the AllBinary Open License Version 1 legal agreement. 
+-- *  
+-- * You may obtain the AllBinary Open License Version 1 legal agreement from 
+-- * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+-- *  
+-- * Created By: Travis Berthelot 
+-- *   
+-- 
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.game.layer.capital
+-- jclass HudCapital extends Capital
+-- jfield HudCapital capitalGraphic
+HudCapital__sinit = global(int64, 0)
+terra HudCapital__clinit() : int64
+    if (HudCapital__sinit ~= 0) then
+        return 0
+    end
+    HudCapital__sinit = 1
+    Capital__clinit()
+    return 0
+end
+terra HudCapital__initFields(this : int64) : int64
+    return 0
+end
+terra HudCapital__init_1(this : int64, p_moneyGraphic : int64) : int64
+    var l_moneyGraphic : int64 = p_moneyGraphic
+    Capital__init_0(this)
+    if (jexc ~= 0) then
+        return 0
+    end
+    HudCapital__initFields(this)
+    HudCapital__uset_capitalGraphic(this, l_moneyGraphic)
+    return 0
+end
+terra HudCapital__new_1(p_moneyGraphic : int64) : int64
+    HudCapital__clinit()
+    var this : int64 = jnew(jcid_HudCapital, jsize_HudCapital)
+    HudCapital__init_1(this, p_moneyGraphic)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return this
+end
+terra HudCapital__m_removeMoney_1__pI(this : int64, p_points : int64) : int64
+    var l_points : int64 = p_points
+    Capital__m_removeMoney_1__hI(this, l_points)
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_reduce_1__hI(HudCapital__uget_capitalGraphic(this), l_points)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+terra HudCapital__m_getTotalMoney_0(this : int64) : int64
+    do return jm_get_0(HudCapital__uget_capitalGraphic(this)) end
+    return 0
+end
+terra HudCapital__m_addMoney_1__pI(this : int64, p_points : int64) : int64
+    var l_points : int64 = p_points
+    Capital__m_addMoney_1__hI(this, l_points)
+    if (jexc ~= 0) then
+        return 0
+    end
+    jm_add_1__hI(HudCapital__uget_capitalGraphic(this), l_points)
+    if (jexc ~= 0) then
+        return 0
+    end
+    return 0
+end
+
