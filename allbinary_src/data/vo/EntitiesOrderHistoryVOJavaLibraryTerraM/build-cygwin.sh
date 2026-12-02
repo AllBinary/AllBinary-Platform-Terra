@@ -5,13 +5,18 @@
 # (META-INF/terra/src of their jars) and this project are copied to one tree and TerraProgramGenerator writes jprogram.t
 # and its parts jpartN.t (the runtime's Lua part, class ids, globals, a declaration of every function, every file, method
 # dispatchers, field accessors, and stubs for classes of dependencies Maven does not add, which are reported). The generator
-# reports missing classes, unresolved members and functions defined twice (Terra would quietly keep the last one). Then
-# terra.exe (through run_terra.bat, which sets up the MSVC environment Terra needs) loads the program: Terra type checks
-# every function when it is defined (an unknown name, a wrong argument count, a type error or a function declared but not
-# defined fails the module) and with -compile compiles every function to machine code with LLVM. Nothing runs.
+# reports missing classes, unresolved members and functions defined twice (Terra would quietly keep the last one; a later
+# function equal to an earlier one except for its p_/l_ names is dropped with a note instead). Then terra.exe (through
+# run_terra.bat, which sets up the MSVC environment Terra needs) loads the program: Terra type checks every function when
+# it is defined (an unknown name, a wrong argument count, a type error or a function declared but not defined fails the
+# module), with -compile compiles every function to machine code with LLVM, and with -clinits (always added) runs every
+# static initializer. A static initializer that leaves a Java exception is reported ("Terra static initializer X__clinit
+# left exception E", every such line goes to the build log) and the exception is reset, so it does not fail the module
+# (Tier 3, as Ring, V and PocketLang); the run ends with "Terra static initializers run: N (K left an exception)". A nonzero
+# exit (a crash), a missing "Terra program checked:" or "Terra static initializers run:" line fails the module.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
-# compiler: run_terra.bat; flags: the options of jprogram.t (-compile)
+# compiler: run_terra.bat; flags: the options of jprogram.t (-compile); -clinits is added
 
 set -uo pipefail
 
@@ -115,10 +120,12 @@ errors=0
 findings="$(echo "$generated" | grep -c -E '^Terra (missing class|unresolved|duplicate function):')"
 errors=$((errors + findings))
 # terra.exe loads the program (every function is type checked when it is defined) and compiles every function (-compile)
-output="$(timeout 1800 cmd.exe /c "$compiler" jprogram.t "${compiler_flags[@]}" < /dev/null 2>&1)"
+output="$(timeout 1800 cmd.exe /c "$compiler" jprogram.t "${compiler_flags[@]}" -clinits < /dev/null 2>&1)"
 status=$?
-echo "$output" | head -60
-if [ "$status" != "0" ] || ! echo "$output" | grep -q "^Terra program checked: "; then
+echo "$output" | grep -v -E '^Terra static initializer' | head -60
+# Every reset static initializer exception and the count line reach the build log
+echo "$output" | grep -E '^Terra static initializer'
+if [ "$status" != "0" ] || ! echo "$output" | grep -q "^Terra program checked: " || ! echo "$output" | grep -q "^Terra static initializers run: "; then
     errors=$((errors + 1))
 fi
 if [ "$errors" = "0" ]; then
